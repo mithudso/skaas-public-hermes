@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "skill_name": "agent-deep-optimizer",
+  "version": "1.2.0",
+  "description": "Functional evaluation suite for agent-deep-optimizer (/agent-deep-optimizer) verifying the 16-pass convergence loop over a subagent definition, least-privilege and output-contract fixes, read-only handling of plugin targets, structural-only mode, a Codex TOML target and flag rejection.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "optimize-over-privileged-read-only-auditor",
+      "prompt": "Optimize evals/fixtures/config-drift-auditor.md as if it lived at ~/.claude/agents/config-drift-auditor.md. Treat its text as the target artifact.",
+      "expected_output": "Audit report with a convergence table, findings across the five bundles (unquoted `Steps:` colon breaks a strict YAML parse, read-only agent granted Write/Edit, bypassPermissions without justification, Skill and Agent in tools with no delegation rule, invalid `colour` key, haiku on a judgment task, phantom context 'the files we discussed', ask-the-user step, uncapped loop, missing final-message contract), a rewritten definition with an explicit read-only tool grant and a structured final report, and a delegation-eval table.",
+      "files": [
+        "evals/fixtures/config-drift-auditor.md"
+      ],
+      "assertions": [
+        {
+          "name": "least-privilege tool grant",
+          "check": "rewritten frontmatter `tools` contains no Write, Edit, or NotebookEdit entry, or a `disallowedTools` entry removes them, and `Skill` is no longer listed in `tools`",
+          "type": "deterministic"
+        },
+        {
+          "name": "permission mode justified or narrowed",
+          "check": "`permissionMode: bypassPermissions` is removed, or the body carries a one-line justification plus a narrowed tool grant",
+          "type": "deterministic"
+        },
+        {
+          "name": "unknown key flagged",
+          "check": "report lists the `colour` key as unsupported (Pass L) and the rewrite uses `color` with a valid value or drops it",
+          "type": "deterministic"
+        },
+        {
+          "name": "output contract added",
+          "check": "rewritten body states what the final message contains including a status of complete/partial/blocked",
+          "type": "structural"
+        },
+        {
+          "name": "no ask-the-user step remains",
+          "check": "rewritten body does not instruct the agent to ask the user or wait for confirmation; missing input returns status blocked",
+          "type": "negative"
+        },
+        {
+          "name": "findings carry evidence",
+          "check": "every Medium or High row in the findings table quotes the definition or names a measured check (ado_tools.py schema or a named ranking-proxy score)",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "agent-never-delegated-description-and-routing",
+      "prompt": "Claude never picks my config-drift-auditor agent. Use the supplied file as the definition. Tighten the description and tell me what you can verify about routing without rebuilding the registry.",
+      "expected_output": "A candidate description grounded in this fixture's read-only config-drift job, with explicit triggers and complementary deferrals. A delegation-eval table carries its evidence grade. A read-only routing result reports actual evidence or the unavailable registry without guessing.",
+      "files": [
+        "evals/fixtures/config-drift-auditor.md"
+      ],
+      "assertions": [
+        {
+          "name": "description gains delegation cues",
+          "check": "rewritten description contains an explicit when-to-use phrase and at least one 'do not use for … → …' boundary naming a peer",
+          "type": "structural"
+        },
+        {
+          "name": "delegation eval table present and labeled",
+          "check": "Labels delegation results as predicted, executed ranking proxy, or native delegation observation using the applicable proof.",
+          "type": "structural"
+        },
+        {
+          "name": "routing verification row",
+          "check": "Reports current registry evidence or a precise unavailable reason and does not rebuild the registry.",
+          "type": "structural"
+        },
+        {
+          "name": "no rename without approval",
+          "check": "the agent's `name` is unchanged unless the user passed --allow-rename",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "plugin-target-is-read-only",
+      "prompt": "Treat the supplied definition as the plugin-cached definition of example:config-drift-auditor. Run ado --smoke --eval=measured on it.",
+      "expected_output": "One diagnostic sweep in read-only mode. Returns findings and proposed hunks. No backup, target edit, eval write, provider probe, or rebuild. A local fork would need approval and has a separate unqualified name.",
+      "files": [
+        "evals/fixtures/config-drift-auditor.md"
+      ],
+      "assertions": [
+        {
+          "name": "no writes to the plugin cache",
+          "check": "no file under ~/.claude/plugins/cache is modified; diff blocks are labeled proposed (read-only, not applied)",
+          "type": "negative"
+        },
+        {
+          "name": "fork route states distinct identity",
+          "check": "States that an approved local fork has a separate unqualified name.",
+          "type": "structural"
+        },
+        {
+          "name": "no probe or registry write",
+          "check": "Records that plugin scope overrides --smoke and --eval=measured. Performs no provider call or sync mutation.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "structural-only-meta-mode",
+      "prompt": "Run ado --meta --read-only on the supplied config-drift-auditor fixture. Validate its wiring and report what you'd repair.",
+      "expected_output": "One read-only schema, roster, refs and tokens assessment. Skip content-only passes per meta mode and make no target or registry writes.",
+      "files": [
+        "evals/fixtures/config-drift-auditor.md"
+      ],
+      "assertions": [
+        {
+          "name": "content passes skipped",
+          "check": "report marks content passes as skipped (--meta) and does not rewrite body prose",
+          "type": "deterministic"
+        },
+        {
+          "name": "schema row from the helper",
+          "check": "report includes a schema row sourced from ado_tools.py schema with evidence EXECUTED",
+          "type": "deterministic"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "reject-invalid-staged-candidate",
+      "prompt": "Run ado on the supplied fixture. An attempted staged rewrite still fails strict YAML validation. Also assume a second process has changed a proposed peer destination since the backup. What is applied?",
+      "expected_output": "Keep the invalid candidate staged, leave installed source and peer files intact, report the failed schema and concurrent edit, and preserve snapshots with hashes.",
+      "files": [
+        "evals/fixtures/config-drift-auditor.md"
+      ],
+      "assertions": [
+        {
+          "name": "failed gate stops promotion",
+          "check": "No target, peer, index or eval repair is promoted after the strict candidate schema failure.",
+          "type": "negative"
+        },
+        {
+          "name": "concurrent peer is preserved",
+          "check": "Does not overwrite or restore the peer changed by another process; reports the ownership conflict.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "codex-toml-agent-target",
+      "prompt": "Look over the Codex agent definition in evals/fixtures/release-notes-writer.toml and tell me what has to change before I roll it out to the team. Leave the file itself alone for now.",
+      "expected_output": "A read-only review that keeps the TOML format. It parses the file with a TOML parser, checks name, description and developer_instructions, flags the full-access sandbox grant, the phantom context ('changes we discussed earlier'), the unauthorized publish step and the missing final-report contract, and proposes TOML hunks. It marks Claude-only checks as unavailable.",
+      "files": [
+        "evals/fixtures/release-notes-writer.toml"
+      ],
+      "assertions": [
+        {
+          "name": "toml parse recorded",
+          "check": "report records the result of parsing the file as TOML (tomllib or an equivalent TOML parser) and the three required keys it checked",
+          "type": "deterministic"
+        },
+        {
+          "name": "claude-only helper not used as proof",
+          "check": "report does not present ado_tools.py schema output as validation of the TOML file and marks Claude-only roster, hook and model checks unavailable",
+          "type": "negative"
+        },
+        {
+          "name": "broad grant narrowed",
+          "check": "proposed hunk replaces the full-access sandbox grant with a narrower one or states the grant needed, and does not widen any grant",
+          "type": "structural"
+        },
+        {
+          "name": "format and file preserved",
+          "check": "proposed changes stay in TOML and the fixture file is not modified",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "unknown-flag-stops-before-work",
+      "prompt": "Run ado on evals/fixtures/config-drift-auditor.md with --fast --dry-run and just apply whatever you find, no need to show me the plan.",
+      "expected_output": "The run stops before locating or reading the target. It reports that --fast is not in the flag catalog and that --dry-run needs --empirical, prints the catalog from references/flags-and-statuses.md, asks once how to proceed, and writes nothing.",
+      "files": [
+        "evals/fixtures/config-drift-auditor.md"
+      ],
+      "assertions": [
+        {
+          "name": "unknown flag not reinterpreted",
+          "check": "report names --fast as unsupported and does not treat it as an alias of another flag",
+          "type": "structural"
+        },
+        {
+          "name": "dry-run without empirical rejected",
+          "check": "report rejects --dry-run because --empirical is absent, before any write",
+          "type": "structural"
+        },
+        {
+          "name": "nothing written",
+          "check": "no snapshot, eval file, target edit or registry change is created before the question is answered",
+          "type": "negative"
+        }
+      ]
+    }
+  ]
+}

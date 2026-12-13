@@ -1,0 +1,9 @@
+# Merge this into ~/.hermes/config.yaml. It starts the skaas command-line tool as a stdio MCP server
+# that serves the read, authoring and actions tools of SKaaS as one server, with your own `skaas login`.
+# Hermes passes the server only PATH, HOME, USER, LANG, TERM, SHELL, TMPDIR and XDG_* variables: when
+# `skaas` is not on the PATH of the Hermes process, give `command` a full path, or let the tool write
+# the entry with full paths for you: skaas connect hermes --bridge
+mcp_servers:
+  skaas:
+    command: skaas
+    args: [mcp-bridge, --server, all]

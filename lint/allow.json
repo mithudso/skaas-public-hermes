@@ -1,0 +1,230 @@
+{
+  "skills/deep-optimizer/agent-deep-optimizer/SKILL.md::harness-file": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/SKILL.md::harness-variable": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/SKILL.md::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 4
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/SKILL.md::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/evals.json::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/evals.json::tool-name": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/trigger-corpus.jsonl::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/trigger-corpus.jsonl::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/trigger-eval.json::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/trigger-eval.json::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/evals/trigger-regression.json::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::harness-key": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::harness-variable": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::tool-call": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::tool-name": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/agent-contract.md::tool-phrase": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 3
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/flags-and-statuses.md::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/flags-and-statuses.md::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::harness-file": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 3
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::harness-key": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::harness-variable": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 6
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::tool-call": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::tool-name": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 10
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/passes.md::tool-phrase": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/references/report-format.md::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/scripts/ado_tools.py::harness-file": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/scripts/ado_tools.py::home-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/scripts/ado_tools.py::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/scripts/ado_tools.py::tool-name": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 13
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/scripts/test_ado_roster_scope.py::project-path": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/agent-deep-optimizer/scripts/test_ado_schema.py::tool-name": {
+    "reason": "This skill audits the agent definition files of other harnesses: their paths, keys and tool names are what it audits.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/ddo/CHANGELOG.md::home-path": {
+    "reason": "History of the source skill, not an instruction.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/deep-optimizer/SKILL.md::project-path": {
+    "reason": "The router's subject: it routes `.codex/agents/*.toml` files to the agent optimizer.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/deep-optimizer/scripts/test_router_consistency.py::project-path": {
+    "reason": "The router's subject: it routes `.codex/agents/*.toml` files to the agent optimizer.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/deep-optimizer/scripts/test_sweep.py::project-path": {
+    "reason": "The router's subject: it routes `.codex/agents/*.toml` files to the agent optimizer.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/skill-optimizer/evals/fixtures/drifted-wrapper/wrapper.md::harness-key": {
+    "reason": "This skill audits skill folders of other harnesses: their paths and keys are what it audits.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/skill-optimizer/references/CHANGELOG.md::home-path": {
+    "reason": "History of the source skill, not an instruction.",
+    "hits": 1
+  },
+  "skills/deep-optimizer/skill-optimizer/references/sync-protocol.md::home-path": {
+    "reason": "Lists the skill roots where a copy of a skill can live: the Hermes folder, the shared `~/.agents` folder and the Claude Code folders. The paths are data for a search command.",
+    "hits": 2
+  },
+  "skills/deep-optimizer/skill-optimizer/references/sync-protocol.md::project-path": {
+    "reason": "A search command leaves out the worktree copies that another harness keeps. The path is data for the search, not a place this skill uses.",
+    "hits": 1
+  },
+  "skills/research/dr/scripts/dr_gate.py::openclaw-name": {
+    "reason": "The gate script and its tests were reviewed in the form of the template and are kept byte for byte, apart from help text, docstrings and comments. `SPILL_NAME_RE` and the spill tests name the file that the other harness's fetch tool writes. A page document of `hermes_page.py` never names a spill file, so the pattern is dead code for this pack and is kept so that the script stays comparable with the template.",
+    "hits": 1
+  },
+  "skills/research/dr/scripts/test_dr_gate.py::openclaw-name": {
+    "reason": "The gate script and its tests were reviewed in the form of the template and are kept byte for byte, apart from help text, docstrings and comments. `SPILL_NAME_RE` and the spill tests name the file that the other harness's fetch tool writes. A page document of `hermes_page.py` never names a spill file, so the pattern is dead code for this pack and is kept so that the script stays comparable with the template.",
+    "hits": 3
+  },
+  "skills/research/rabbithole/scripts/dr_gate.py::openclaw-name": {
+    "reason": "The gate script and its tests were reviewed in the form of the template and are kept byte for byte, apart from help text, docstrings and comments. `SPILL_NAME_RE` and the spill tests name the file that the other harness's fetch tool writes. A page document of `hermes_page.py` never names a spill file, so the pattern is dead code for this pack and is kept so that the script stays comparable with the template.",
+    "hits": 1
+  },
+  "skills/skaas/skaas-audit-fix/SKILL.md::harness-key": {
+    "reason": "Documents the SKILL.md keys that the SKaaS audit checks, `allowed-tools` among them.",
+    "hits": 2
+  },
+  "skills/skaas/skaas-audit-fix/SKILL.md::tool-call": {
+    "reason": "Quotes the permission pattern of another harness that the SKaaS audit rule SEC-017 names as the narrow form.",
+    "hits": 1
+  },
+  "skills/skaas/skaas-audit-fix/references/rules.md::harness-key": {
+    "reason": "Documents the SKILL.md keys that the SKaaS audit checks, `allowed-tools` among them.",
+    "hits": 2
+  },
+  "skills/skaas/skaas-audit-fix/references/rules.md::tool-call": {
+    "reason": "Quotes the permission pattern of another harness that the SKaaS audit rule SEC-017 names as the narrow form.",
+    "hits": 1
+  },
+  "skills/skaas/skaas-author/references/format.md::harness-key": {
+    "reason": "Documents the SKILL.md keys that the SKaaS audit checks, `allowed-tools` among them.",
+    "hits": 2
+  },
+  "skills/skaas/skaas-cli/references/commands.md::home-path": {
+    "reason": "Reference of the skaas command-line tool: it says where `skaas local follow` links skills for each harness.",
+    "hits": 2
+  },
+  "skills/skaas/skaas-cli/references/commands.md::openclaw-name": {
+    "reason": "The reference of the skaas command: it lists the agents that the tool can connect, other harnesses included.",
+    "hits": 6
+  },
+  "skills/skaas/skaas-use/SKILL.md::openclaw-name": {
+    "reason": "The skill lists the agents that `skaas connect` and `skaas add` write for, other harnesses included.",
+    "hits": 2
+  },
+  "skills/skaas/skaas-use/SKILL.md::project-path": {
+    "reason": "Says where `skaas add` links a skill for Claude Code, beside the `.agents/skills` folder that Hermes reads in a trusted project.",
+    "hits": 1
+  },
+  "skills/skaas/skaas-use/references/cli.md::project-path": {
+    "reason": "Says where `skaas add` links a skill for Claude Code, beside the `.agents/skills` folder that Hermes reads in a trusted project.",
+    "hits": 1
+  },
+  "skills/llms/llms-txt-tooling/references/llms-deep-optimizer/scripts/test_llms_lint.py::private-store": {
+    "reason": "A test that the package names no tool that it does not ship: it holds the names to look for.",
+    "hits": 3
+  }
+}

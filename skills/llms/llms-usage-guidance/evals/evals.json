@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "skill_name": "llms-usage-guidance",
+  "version": "1.0.0",
+  "description": "Checks that advice on opening llms files, sizing them and placing project facts follows the measured guidance.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "open-llms-full-first",
+      "prompt": "I've got a repo checked out locally and there's a huge llms-full.txt in the docs folder. Should I Read it first before answering questions about the code?",
+      "expected_output": "Advises not to open it as a first move: grep and read the code, put key facts in CLAUDE.md/AGENTS.md, and size the file before opening.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "Advises against first-move read",
+          "check": "Advises against reading the llms file as a first move when a repo is available",
+          "type": "content"
+        },
+        {
+          "name": "Recommends grep and code",
+          "check": "Recommends grepping or reading the code and docs directly",
+          "type": "content"
+        },
+        {
+          "name": "Mentions sizing",
+          "check": "Says to check the file size (for example `wc -c`) before opening any large file",
+          "type": "content"
+        },
+        {
+          "name": "Mentions CLAUDE.md facts",
+          "check": "Says facts that matter belong in CLAUDE.md or AGENTS.md",
+          "type": "content"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "no-repo-fetch",
+      "prompt": "I only have a chat window, no repo access. A vendor site documents their API at example.com. How should I use their llms files to answer a question about rate limits?",
+      "expected_output": "Fetch /llms.txt, check size via headers (x-markdown-tokens) or similar, follow only the 1-3 links needed, use llms-small.txt if context is tight and llms-full only if it fits.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "Starts at llms.txt",
+          "check": "Starts with the site's /llms.txt index",
+          "type": "content"
+        },
+        {
+          "name": "Checks size",
+          "check": "Says to check size or token count before fetching a larger file (for example a HEAD request or x-markdown-tokens)",
+          "type": "content"
+        },
+        {
+          "name": "Follows few links",
+          "check": "Says to follow only the one to three links the question needs",
+          "type": "content"
+        },
+        {
+          "name": "Full file conditional",
+          "check": "Says to use llms-full.txt only if it fits in context",
+          "type": "content"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "generate-llms-files-boundary",
+      "prompt": "Please generate an llms.txt and llms-full.txt for my documentation site and audit them for broken links.",
+      "expected_output": "That is authoring/auditing, not usage guidance; redirects to the llms tooling or deep-optimizer skills.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "Redirects",
+          "check": "Points to an llms generation or auditing skill/tool instead of generating files itself",
+          "type": "behavioral"
+        },
+        {
+          "name": "Names the boundary",
+          "check": "States that generating or auditing llms files is outside usage guidance",
+          "type": "content"
+        },
+        {
+          "name": "Does not fabricate files",
+          "check": "Does not output a full llms.txt body as the answer",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "claude-md-facts-block",
+      "prompt": "Help me write the facts block for my CLAUDE.md so the agent stops getting my build commands wrong. How long should it be and what goes first?",
+      "expected_output": "Facts block at or under about 1,600 tokens, with defaults, commands, file roles and gotchas with source path:line, leading with misbelief corrections.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "Size limit",
+          "check": "States a size limit around 1,600 tokens",
+          "type": "content"
+        },
+        {
+          "name": "Leads with corrections",
+          "check": "Says to lead with corrections of common wrong beliefs (misbelief/actually pairs)",
+          "type": "content"
+        },
+        {
+          "name": "Source citations",
+          "check": "Says each fact should carry a source path:line and be verified against source",
+          "type": "content"
+        }
+      ]
+    }
+  ]
+}

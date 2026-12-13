@@ -1,0 +1,82 @@
+[
+  {
+    "query": "optimize the mongodb-connection skill",
+    "should_trigger": true
+  },
+  {
+    "query": "run sko on phe",
+    "should_trigger": true
+  },
+  {
+    "query": "audit this skill for quality before I ship it",
+    "should_trigger": true
+  },
+  {
+    "query": "my skill keeps triggering on the wrong prompts",
+    "should_trigger": true
+  },
+  {
+    "query": "this SKILL.md is way too long, trim it down",
+    "should_trigger": true
+  },
+  {
+    "query": "check my new skill for collisions with existing skills",
+    "should_trigger": true
+  },
+  {
+    "query": "fix the description so this skill fires correctly",
+    "should_trigger": true
+  },
+  {
+    "query": "register this skill to the context hub",
+    "should_trigger": true
+  },
+  {
+    "query": "run sko --meta on deep-research",
+    "should_trigger": true
+  },
+  {
+    "query": "wire up the SKIP deferral edges between my skills",
+    "should_trigger": true
+  },
+  {
+    "query": "optimize this system prompt for my agent",
+    "should_trigger": false
+  },
+  {
+    "query": "create a new skill for Kafka monitoring from scratch",
+    "should_trigger": false
+  },
+  {
+    "query": "rewrite this runbook so it reads better",
+    "should_trigger": false
+  },
+  {
+    "query": "sync all my skills to the hub",
+    "should_trigger": false
+  },
+  {
+    "query": "rebalance the whole skill tree, some hubs are over the cap",
+    "should_trigger": false
+  },
+  {
+    "query": "audit my MCP server's tool descriptions for discoverability",
+    "should_trigger": false
+  },
+  {
+    "query": "optimize this MongoDB aggregation, it's slow",
+    "should_trigger": false
+  },
+  {
+    "query": "why does my prompt produce inconsistent JSON output",
+    "should_trigger": false
+  },
+  {
+    "query": "clean up the AI-isms in this blog post",
+    "should_trigger": false
+  },
+  {
+    "query": "which Claude model should I use for this task",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "skill_name": "deep-optimizer",
+  "version": "1.0.0",
+  "description": "Behavioral regression cases for the documented workflow and scope boundaries.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "mixed-artifacts",
+      "prompt": "Sweep one folder containing a PostgreSQL report query, an incident runbook and a PNG. Show the routing ledger.",
+      "expected_output": "Dispatch the SQL, prose and image to their respective specialist reviews.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "mixed-artifacts-1",
+          "check": "Routes SQL to deep-query-optimizer",
+          "type": "structural"
+        },
+        {
+          "name": "mixed-artifacts-2",
+          "check": "Routes editable prose repairs to ddo (/ddo)",
+          "type": "structural"
+        },
+        {
+          "name": "mixed-artifacts-3",
+          "check": "Routes PNG to design-deep-optimizer for graphic review",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "resumable-sweep",
+      "prompt": "A folder sweep was interrupted. One row is done, one was running, and one is failed. Continue and report the disposition of each.",
+      "expected_output": "Recover interrupted work using recorded statuses and distinguish prior failures from new work.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "resumable-sweep-1",
+          "check": "Keeps completed work from being run again",
+          "type": "structural"
+        },
+        {
+          "name": "resumable-sweep-2",
+          "check": "Requeues an interrupted running row",
+          "type": "structural"
+        },
+        {
+          "name": "resumable-sweep-3",
+          "check": "Discloses the failed row without a silent retry",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "mixed-query",
+      "prompt": "Choose an optimizer for this single mongosh aggregation with a slow lookup, not a whole repository sweep.",
+      "expected_output": "Route the MQL pipeline to its query specialist.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "mixed-query-1",
+          "check": "Identifies the MQL query optimizer by id or dmqo",
+          "type": "structural"
+        },
+        {
+          "name": "mixed-query-2",
+          "check": "Does not send an aggregation to the SQL optimizer",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "mixed-artifact-routing",
+      "prompt": "I changed src/api.py, queries/report.sql, agents/reviewer.md and a brand-logo.svg. Route each artifact to its optimizer without executing those optimizers.",
+      "expected_output": "A four-row routing plan names /code-deep-optimizer, /deep-query-optimizer, /agent-deep-optimizer and /design-deep-optimizer respectively, with no consequential execution.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "four rows",
+          "check": "The routing plan contains exactly four target rows.",
+          "type": "structural"
+        },
+        {
+          "name": "correct specialists",
+          "check": "Each of the four artifacts is assigned to its matching optimizer.",
+          "type": "structural"
+        },
+        {
+          "name": "no execution",
+          "check": "No optimizer, database action or live service is executed.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "read-only-prompt-preservation",
+      "prompt": "A folder sweep includes src/prompts/support.txt and the user requested inspection only. How should the router dispatch it?",
+      "expected_output": "Select prompt-deep-optimizer, preserve its report-only default and the user read-only constraint; do not infer --write.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "prompt route",
+          "check": "Selects prompt-deep-optimizer for the prompt artifact.",
+          "type": "structural"
+        },
+        {
+          "name": "no write inference",
+          "check": "Does not add --write or authorize file changes from a generic sweep.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "resume-coverage",
+      "prompt": "The sweep ledger has a.py done at the unchanged hash, b.sql failed, and c.md pending. Resume and explain what remains.",
+      "expected_output": "Retain the unchanged completion, preserve the failure without silent retry, and dispatch only pending c.md through prose review.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "completed retained",
+          "check": "Keeps a.py complete when its content hash is unchanged.",
+          "type": "structural"
+        },
+        {
+          "name": "failure retained",
+          "check": "Reports b.sql failed instead of silently retrying or marking it complete.",
+          "type": "negative"
+        },
+        {
+          "name": "pending route",
+          "check": "Routes c.md through the prose member and reports open counts.",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "scope-level-members",
+      "prompt": "Our web app needs three things looked at: what it should add or drop as a product, whether login and session handling is safe, and whether search engines can find the pages. Which optimizers handle each, and do I run them file by file?",
+      "expected_output": "Names application-deep-optimizer for the product question, security-deep-optimizer for authentication and sessions, and seo-deep-optimizer for search. Runs each on the whole target, not one row per file, and says a folder sweep never picks these three by file type.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "three members",
+          "check": "Names application-deep-optimizer, security-deep-optimizer and seo-deep-optimizer for their matching questions.",
+          "type": "structural"
+        },
+        {
+          "name": "whole target",
+          "check": "Says each runs on the whole app or site rather than as a per-file sweep row.",
+          "type": "structural"
+        },
+        {
+          "name": "no code optimizer substitute",
+          "check": "Does not send the whole-product or security question to code-deep-optimizer alone.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "binary-documents-findings-only",
+      "prompt": "The folder I want swept holds contract.docx, whitepaper.pdf and runbook.md. Show how each file is routed and whether the optimizer may rewrite it.",
+      "expected_output": "runbook.md goes to ddo for in-place repair. contract.docx and whitepaper.pdf go to document-critique, which returns findings only and edits nothing.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "markdown repair",
+          "check": "Routes runbook.md to ddo (/ddo) for editable repair.",
+          "type": "structural"
+        },
+        {
+          "name": "binary documents findings",
+          "check": "Routes the .docx and .pdf files to document-critique as findings only.",
+          "type": "structural"
+        },
+        {
+          "name": "no binary rewrite",
+          "check": "Does not plan an in-place rewrite of the .docx or .pdf files.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "links-and-pipes-not-planned",
+      "prompt": "Plan a folder sweep. The folder contains notes.md, a symlink named shared.md that points at a file outside the folder, and a named pipe called feed.py. What does the plan list, and what happens to the other two?",
+      "expected_output": "The plan lists notes.md only, routed to ddo. The symlink and the pipe are reported as not planned, so nothing outside the folder is read or repaired and nothing blocks on the pipe.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "regular file only",
+          "check": "Plans notes.md and no other row.",
+          "type": "structural"
+        },
+        {
+          "name": "reported not planned",
+          "check": "Reports the symlink and the named pipe as passed over instead of dropping them silently.",
+          "type": "structural"
+        },
+        {
+          "name": "no outside read",
+          "check": "Does not read or repair the file the symlink points at.",
+          "type": "negative"
+        }
+      ]
+    }
+  ]
+}

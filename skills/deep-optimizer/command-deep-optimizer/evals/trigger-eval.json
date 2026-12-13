@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Run the deep command optimizer on this shell pipeline.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I get the same matches with fewer spawned programs on macOS?",
+    "should_trigger": true
+  },
+  {
+    "query": "This Linux command is slow on large input. Find an equivalent with no extra packages.",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare this PowerShell pipeline with a native filter. Keep the same files and object fields.",
+    "should_trigger": true
+  },
+  {
+    "query": "I parse verbose Git status to get paths. Can the invocation give stable machine-readable output?",
+    "should_trigger": true
+  },
+  {
+    "query": "I use four clicks to export and then filter a spreadsheet. Is there a simpler way to export the same selected rows?",
+    "should_trigger": true
+  },
+  {
+    "query": "We call this tool 80 times. Can one invocation preserve results, order and errors?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find a lower-load way to accomplish these three commands on BusyBox.",
+    "should_trigger": true
+  },
+  {
+    "query": "Could an installed CLI replace these app export steps on Windows while retaining the same result?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review only. Can this command return the same JSON fields with smaller and easier-to-parse output?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the full application deep optimizer on the product roadmap, every feature and user journey.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor the implementation of this Bash script and repair its failing parser tests.",
+    "should_trigger": false
+  },
+  {
+    "query": "The query runs through a shell command. Tune the PostgreSQL join plan and indexes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve the production system prompt that decides which tools an agent calls.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit this SKILL.md and my /optimize slash command wrapper, then fix their triggers and packaging.",
+    "should_trigger": false
+  },
+  {
+    "query": "Diagnose the cause of this command's connection error. I only need to know why it failed.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tell me how to install the vendor's Windows utility.",
+    "should_trigger": false
+  },
+  {
+    "query": "Proofread this Markdown runbook without changing the command it documents.",
+    "should_trigger": false
+  },
+  {
+    "query": "Choose a different color and layout for the app's report screen.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the documented syntax of jq's raw output flag?",
+    "should_trigger": false
+  }
+]

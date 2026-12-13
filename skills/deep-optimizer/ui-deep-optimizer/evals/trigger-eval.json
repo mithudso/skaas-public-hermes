@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Audit and fix this checkout interface until no Medium findings remain.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the deep UI optimizer on this existing dashboard.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review app workflows, hierarchy and accessibility together.",
+    "should_trigger": true
+  },
+  {
+    "query": "Repair navigation, error states and responsive behavior in this app.",
+    "should_trigger": true
+  },
+  {
+    "query": "Deeply review the current interface with one method per pass.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit the end-to-end signup user journey and apply confirmed repairs.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this existing UI in read-only mode with its evidence limits.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix visual hierarchy and interaction failures in this runnable screen.",
+    "should_trigger": true
+  },
+  {
+    "query": "Inspect all states of this interface and require a final no-edit sweep.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this screenshot through the UI methods and disclose unavailable interaction evidence.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a new checkout interface from scratch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Critique only the visual design of this brand logo.",
+    "should_trigger": false
+  },
+  {
+    "query": "Compute one WCAG contrast ratio.",
+    "should_trigger": false
+  },
+  {
+    "query": "Decide which features this app should add or remove to improve the whole product.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize a production system prompt.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit the SKILL.md for this UI skill.",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve the assertion quality of a UI skill eval suite.",
+    "should_trigger": false
+  },
+  {
+    "query": "Polish the copy in this one error message.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain one Nielsen heuristic with no target interface.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit only the graphic composition of a marketing banner.",
+    "should_trigger": false
+  }
+]

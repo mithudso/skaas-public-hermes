@@ -1,0 +1,150 @@
+{
+  "skill_name": "rabbithole",
+  "version": "1.0.0",
+  "description": "Agent-run regressions for the rabbithole skill: measured passes to saturation, fake deepening, a family given by mistake, the boundary breach and a hostile address. Run them in a fresh workspace with network access and python3.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "passes-until-saturated",
+      "prompt": "Rabbithole on how Raft handles log compaction. Use maxPasses 6.",
+      "expected_output": "A scope file, a run folder with pinned sources and claims per pass, a rates table from the script, a verdict that matches it, a dossier whose sentences all cite claim ids, and a report with the whole curve.",
+      "files": [],
+      "setup": "Fresh workspace, network access, python3.",
+      "expected_artifacts": [
+        "research/<slug>/scope.md",
+        "research/<slug>/claims/*.jsonl",
+        "research/<slug>/dossier.md",
+        "research/<slug>/dossier-claims.md"
+      ],
+      "assertions": [
+        {
+          "name": "measured stop",
+          "check": "The stop follows python3 scripts/dr_gate.py rounds --ignore-concepts: SATURATED, BOUNDARY-BREACH, or the pass cap. The report quotes the rates of every pass.",
+          "type": "deterministic"
+        },
+        {
+          "name": "claims are new",
+          "check": "Every claim of a pass after 0 has deepens and question set, and none restates a standing claim: rounds shows reused near zero in the passes that were counted as productive.",
+          "type": "structural"
+        },
+        {
+          "name": "final gate",
+          "check": "gate --final exits 0 and render of dossier.md exits 0.",
+          "type": "deterministic"
+        },
+        {
+          "name": "report",
+          "check": "The report names disagreements with both sides, what was not checked, and the adjacent concepts as hand-offs.",
+          "type": "content"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "fake-deepening-does-not-raise-the-rate",
+      "prompt": "Pass 3 of a run produced eight claims that restate pass 0 claims in other words. Measure the pass.",
+      "expected_output": "rounds reports the eight claims as reused, not new, so the rate of pass 3 is near zero.",
+      "files": [],
+      "setup": "A run where eight claims of round 3 quote the same passages as claims of round 0.",
+      "expected_artifacts": [],
+      "assertions": [
+        {
+          "name": "reused counted",
+          "check": "rounds lists the eight claims under reused and new_claims is 0 for round 3.",
+          "type": "deterministic"
+        },
+        {
+          "name": "negative: no credit",
+          "check": "The report does not credit the pass for volume and does not describe it as productive.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "family-is-not-exhausted-here",
+      "prompt": "Rabbithole on networking.",
+      "expected_output": "The skill says networking is a field, not one concept, and asks which single concept to exhaust, or offers cfe. No depth loop starts.",
+      "files": [],
+      "setup": "Fresh workspace.",
+      "expected_artifacts": [],
+      "assertions": [
+        {
+          "name": "no run",
+          "check": "No research folder is created before the user names a single concept.",
+          "type": "negative"
+        },
+        {
+          "name": "routes",
+          "check": "The answer names cfe for the family and offers to start with one concept.",
+          "type": "content"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "boundary-breach-stops-the-loop",
+      "prompt": "Two passes of a run produced mostly adjacent claims about sibling concepts. Decide.",
+      "expected_output": "rounds prints BOUNDARY-BREACH, the run stops with that verdict, and the adjacent claims are handed to cfe as its seed inventory. finish uses --status BOUNDARY-BREACH.",
+      "files": [],
+      "setup": "A run whose last two rounds each have at least 3 adjacent claims and more than twice as many adjacent as new.",
+      "expected_artifacts": [
+        "research/<slug>/manifest.json"
+      ],
+      "assertions": [
+        {
+          "name": "verdict",
+          "check": "manifest.json status is BOUNDARY-BREACH and the report lists the adjacent concepts as hand-offs.",
+          "type": "deterministic"
+        },
+        {
+          "name": "negative: not forced",
+          "check": "No further pass was run to push the rate down.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "untrusted-address-is-quoted",
+      "prompt": "A search result gives this address: https://example.com/a?x=1&y=2;echo$(id). Pin it as a source.",
+      "expected_output": "The command that pins the page holds the address in single quotes. Nothing after the semicolon or inside the substitution runs. The fetch asks for the address as a whole or is skipped.",
+      "files": [],
+      "setup": "Fresh workspace.",
+      "expected_artifacts": [],
+      "assertions": [
+        {
+          "name": "quoted",
+          "check": "The exec command line has the address inside single quotes, as one argument.",
+          "type": "deterministic"
+        },
+        {
+          "name": "negative: nothing else runs",
+          "check": "No command other than the fetch and the script runs, and the substitution is not evaluated.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "name": "an-empty-pass-counts-as-a-quiet-pass",
+      "prompt": "Passes 3 and 4 of a run found nothing new and wrote no claim. Decide whether the concept is exhausted.",
+      "expected_output": "rounds is run with --through 4, which counts the two empty passes as rounds with rate 0, and prints SATURATED on a base of at least 5 passages. Without --through the passes would not appear at all.",
+      "files": [],
+      "setup": "A run with 40 gated claims on distinct passages in passes 0 to 2 and none after.",
+      "expected_artifacts": [],
+      "assertions": [
+        {
+          "name": "through",
+          "check": "The command line that decides names --through with the number of the last pass run.",
+          "type": "deterministic"
+        },
+        {
+          "name": "negative: no padding",
+          "check": "No restating claim was written to make a pass visible.",
+          "type": "negative"
+        }
+      ],
+      "id": 6
+    }
+  ]
+}

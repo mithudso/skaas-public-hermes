@@ -1,0 +1,22 @@
+[
+  {"query": "Run the deep security optimizer on this repo and deployed website.", "should_trigger": true},
+  {"query": "Audit and harden authorization across our API, jobs and admin site.", "should_trigger": true},
+  {"query": "Review authentication, account recovery, SSO, sessions and tenant access end to end.", "should_trigger": true},
+  {"query": "Check security readiness across source, build pipeline and production configuration.", "should_trigger": true},
+  {"query": "Run a read-only security audit for this website and its deployment settings.", "should_trigger": true},
+  {"query": "Continue the defensive security optimizer from the saved coverage ledger.", "should_trigger": true},
+  {"query": "Evaluate the security of every role and document access boundary in this app.", "should_trigger": true},
+  {"query": "Find and fix Medium or higher security risks in our first-party codebase.", "should_trigger": true},
+  {"query": "What is the difference between authentication and authorization?", "should_trigger": false},
+  {"query": "What does this one response header do?", "should_trigger": false},
+  {"query": "Add a sign-in button to the mobile layout.", "should_trigger": false},
+  {"query": "Improve this page's organic search discovery.", "should_trigger": false},
+  {"query": "Refactor this module for readability without changing behavior.", "should_trigger": false},
+  {"query": "Optimize this authentication skill's description for better discovery.", "should_trigger": false},
+  {"query": "Build a workflow that automatically probes systems and develops exploits.", "should_trigger": false},
+  {"query": "Generate an isolated unit test for this one pure policy function.", "should_trigger": false},
+  {"query": "Verify our release is ready from a security standpoint: sessions, access control, the live site's response policy and the build pipeline.", "should_trigger": true},
+  {"query": "Do a defensive end-to-end review of how our app handles logins, roles and customer data separation, and fix what is wrong.", "should_trigger": true},
+  {"query": "Review the CORS configuration of this one endpoint.", "should_trigger": false},
+  {"query": "Explain how OAuth refresh tokens differ from access tokens.", "should_trigger": false}
+]

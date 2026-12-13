@@ -1,0 +1,227 @@
+{
+  "hermes_version": "2026.9.24",
+  "taps": [
+    {
+      "repo": "mithudso/skaas-public-hermes",
+      "path": "skills/deep-optimizer/"
+    },
+    {
+      "repo": "mithudso/skaas-public-hermes",
+      "path": "skills/llms/"
+    },
+    {
+      "repo": "mithudso/skaas-public-hermes",
+      "path": "skills/research/"
+    },
+    {
+      "repo": "mithudso/skaas-public-hermes",
+      "path": "skills/skaas/"
+    }
+  ],
+  "skills": [
+    {
+      "name": "agent-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/agent-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "application-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/application-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "code-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/code-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "command-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/command-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "ddo",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/ddo",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "deep-query-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/deep-query-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "design-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/design-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "prompt-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/prompt-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "security-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/security-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "seo-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/seo-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "skill-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/skill-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "ui-deep-optimizer",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/deep-optimizer/ui-deep-optimizer",
+      "category": "deep-optimizer"
+    },
+    {
+      "name": "llms-txt-tooling",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/llms/llms-txt-tooling",
+      "category": "llms"
+    },
+    {
+      "name": "llms-usage-guidance",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/llms/llms-usage-guidance",
+      "category": "llms"
+    },
+    {
+      "name": "cfe",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/research/cfe",
+      "category": "research"
+    },
+    {
+      "name": "dr",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/research/dr",
+      "category": "research"
+    },
+    {
+      "name": "full-suite",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/research/full-suite",
+      "category": "research"
+    },
+    {
+      "name": "rabbithole",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/research/rabbithole",
+      "category": "research"
+    },
+    {
+      "name": "skaas-admin",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-admin",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-audit-fix",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-audit-fix",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-author",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-author",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-cli",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-cli",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-connectors",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-connectors",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-context",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-context",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-handoff",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-handoff",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-memory",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-memory",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-project",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-project",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-research-ingest",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-research-ingest",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-selfhost",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-selfhost",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-setup",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-setup",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-summary",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-summary",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-task",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-task",
+      "category": "skaas"
+    },
+    {
+      "name": "skaas-use",
+      "source": "github",
+      "identifier": "mithudso/skaas-public-hermes/skills/skaas/skaas-use",
+      "category": "skaas"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# Routing tests of skaas-use. The suite runs against all five product skills, so the cases
+# that belong to another skill are checked against it. From the repository root:
+#   skaas test skills --file skills/skaas-use/skaas.tests.yaml
+
+# Cases for this skill.
+- query: "find a skill for reviewing pull requests and load it pinned to a release"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "install a skill with the skaas CLI and record it in skaas.lock"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "search SKaaS over MCP for a skill that fits my task"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "load a skill release by hash and follow next_offset until the guide ends"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "is there already a skill for database migrations?"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "get the code-review skill from acme/platform and keep it pinned"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "which skill should I load for writing release notes"
+  expect: { skill: skaas-use, top_k: 1 }
+
+# Cases that belong to one of the other four skills.
+- query: "write a description and routing tests so my new skill gets picked"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "my skill audit reports a failing finding and I need to fix it"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "back up and restore my self-hosted SKaaS server with Docker Compose"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "revoke a token and change the role of a member"
+  expect: { skill: skaas-admin, top_k: 1 }
+
+# Cases that no skill should answer: greetings and requests from other fields.
+- query: "good morning"
+  expect: { none: true }
+- query: "thanks, that is all for today"
+  expect: { none: true }
+- query: "what is the weather in Lisbon this weekend"
+  expect: { none: true }
+- query: "review my pull request for style problems"
+  expect: { none: true }
+- query: "write a poem about autumn"
+  expect: { none: true }
+
+# Cases for the install loop of the command-line tool.
+- query: "skaas update says the lockfile digest does not match"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "install a skill from skaas into my project"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "connect Claude Code to SKaaS over MCP"
+  expect: { skill: skaas-use, top_k: 1 }
+
+# A request from another field must not select it.
+- query: "install nodejs on my laptop"
+  expect: { none: true }
+
+# Cases for signatures and verification.
+- query: "verify that my installed skills match the lockfile and are signed"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "refuse to install a skill release that has no signature"
+  expect: { skill: skaas-use, top_k: 1 }

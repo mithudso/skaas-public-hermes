@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Do a full suite on vector database indexing: map it, research every gap, build llms packs and a rollup.",
+    "should_trigger": true
+  },
+  {
+    "query": "full-suite on conformal prediction, dry run first",
+    "should_trigger": true
+  },
+  {
+    "query": "Research streaming systems end to end: scout the llms.txt hosts, research to saturation, then compile the packs and the family index.",
+    "should_trigger": true
+  },
+  {
+    "query": "Leave nothing about consensus protocols unexhausted: concept map, research, per-concept packs, one rollup.",
+    "should_trigger": true
+  },
+  {
+    "query": "run the full research chain for observability but skip the scout, there is no public web presence",
+    "should_trigger": true
+  },
+  {
+    "query": "full suite on our internal deployment pipeline, --no-scout, time boxed to 45 minutes",
+    "should_trigger": true
+  },
+  {
+    "query": "Map the family around databases and score the gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Research Raft log compaction and make a skill.",
+    "should_trigger": false
+  },
+  {
+    "query": "Go as deep as possible on Bloom filter sizing.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the broken links in my llms.txt.",
+    "should_trigger": false
+  },
+  {
+    "query": "Turn these meeting notes into an llms.txt.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the default TCP initial window?",
+    "should_trigger": false
+  }
+]

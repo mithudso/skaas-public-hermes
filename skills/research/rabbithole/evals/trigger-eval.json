@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Rabbithole on Raft log compaction. Go as deep as it goes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Deepen my understanding of the TCP congestion avoidance algorithm until there is nothing new to learn.",
+    "should_trigger": true
+  },
+  {
+    "query": "Exhaust everything about Bloom filter false positive rates, passes until nothing new comes up.",
+    "should_trigger": true
+  },
+  {
+    "query": "Go as deep as possible on how B-tree page splits work, with primary sources and where experts disagree.",
+    "should_trigger": true
+  },
+  {
+    "query": "keep researching WAL fsync semantics until another pass finds nothing new",
+    "should_trigger": true
+  },
+  {
+    "query": "/rabbithole consistent hashing",
+    "should_trigger": true
+  },
+  {
+    "query": "What am I missing about distributed systems in general?",
+    "should_trigger": false
+  },
+  {
+    "query": "Research CRDTs and make a skill from it.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is a Bloom filter?",
+    "should_trigger": false
+  },
+  {
+    "query": "Map the whole database field and score the gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this article for me.",
+    "should_trigger": false
+  },
+  {
+    "query": "Pull everything these three documentation sets say about caching into one pack.",
+    "should_trigger": false
+  }
+]

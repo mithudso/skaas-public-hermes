@@ -1,0 +1,90 @@
+[
+  {
+    "query": "My subagent never gets picked; audit its delegation description.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run ado on the release-notes agent definition.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the tool grant in .claude/agents/reviewer.md for least privilege.",
+    "should_trigger": true
+  },
+  {
+    "query": "Optimize this agent file and its final report contract.",
+    "should_trigger": true
+  },
+  {
+    "query": "Check why the user-level and project-level agents with the same name collide.",
+    "should_trigger": true
+  },
+  {
+    "query": "Validate agent frontmatter fields and stop conditions.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit my custom Claude Code agent, but leave its definition read-only.",
+    "should_trigger": true
+  },
+  {
+    "query": "Add delegation evals to this existing agent definition.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which model and effort should this subagent run under?",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix an agent that assumes it can see the parent conversation.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the release-notes agent on this commit range.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite the production system prompt string in src/prompts.py.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit my SKILL.md trigger accuracy.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize the assertion quality in evals/evals.json.",
+    "should_trigger": false
+  },
+  {
+    "query": "List every missing or ignored agent across the whole roster.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design an AG2 multi-agent workflow from scratch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how Claude subagents work in general.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the Python function used by my agent tool.",
+    "should_trigger": false
+  },
+  {
+    "query": "Polish this prose handoff note for a colleague.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a new agent from an idea; I have no definition yet.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit this Codex agent TOML: check its developer_instructions and sandbox grant.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Codex config.toml profile with my sandbox and approval defaults.",
+    "should_trigger": false
+  }
+]

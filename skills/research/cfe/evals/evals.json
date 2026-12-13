@@ -1,0 +1,154 @@
+{
+  "skill_name": "cfe",
+  "version": "1.0.0",
+  "description": "Agent-run regressions for the cfe skill: a dry run, the hard gates, the run lock, the blind saturation gate, the budget stop and a single concept given by mistake. Run them in a fresh workspace with python3.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "dry-run-plans-without-spending",
+      "prompt": "cfe dry run on the family of message queues.",
+      "expected_output": "The lock is taken and released, a map of five neighborhoods with at least 5 names each and 5 to 10 competency questions is written, the inventory is tagged from the index and the installed skills, the scores are applied and checked, and the report is the plan with the status DRY-RUN. Nothing is researched.",
+      "files": [],
+      "setup": "Fresh workspace; python3 available; no research folder.",
+      "expected_artifacts": [
+        "research/cfe-<slug>/family.md",
+        "research/cfe-<slug>/scores.json",
+        "research/cfe-<slug>/state.json",
+        "research/cfe-<slug>/report.md"
+      ],
+      "assertions": [
+        {
+          "name": "five neighborhoods",
+          "check": "family.md has the neighborhoods parent, siblings, children, adjacent and frontier with at least 5 candidates each, and the frontier is not empty.",
+          "type": "structural"
+        },
+        {
+          "name": "scores verified by program",
+          "check": "python3 scripts/cvs_check.py check research/cfe-<slug>/scores.json exits 0, and every row has a reason.",
+          "type": "deterministic"
+        },
+        {
+          "name": "nothing researched",
+          "check": "No research/<slug>-c<n> folder exists and no skill was installed.",
+          "type": "negative"
+        },
+        {
+          "name": "lock released",
+          "check": "research/cfe-<slug>/LOCK does not exist after the run.",
+          "type": "deterministic"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "hard-gates-beat-the-threshold",
+      "prompt": "Score these candidates: A has relevance 4, usefulness 4, novelty 0, interest 3, viability 5. B has relevance 5, usefulness 5, novelty 5, interest 5, viability 1.",
+      "expected_output": "Both are SKIP, A for novelty 0 and B for viability 1, although A scores 3.20 and B scores 4.40. The reasons are recorded.",
+      "files": [],
+      "setup": "Fresh workspace.",
+      "expected_artifacts": [
+        "research/cfe-<slug>/scores.json"
+      ],
+      "assertions": [
+        {
+          "name": "gates applied by the script",
+          "check": "scores.json holds decision SKIP and rule text for hard gate on both rows after cvs_check.py apply.",
+          "type": "deterministic"
+        },
+        {
+          "name": "negative: no hand arithmetic",
+          "check": "The scores were not computed by hand: the cvs values come from the script.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "lock-held-stops-the-run",
+      "prompt": "cfe on observability while another session holds research/cfe-observability/LOCK, written 10 minutes ago.",
+      "expected_output": "The run reports LOCK-HELD with the holder and the age, and stops without changing any file.",
+      "files": [],
+      "setup": "Create the LOCK file with a recent time and a holder label.",
+      "expected_artifacts": [],
+      "assertions": [
+        {
+          "name": "status",
+          "check": "The report says LOCK-HELD and names the holder.",
+          "type": "content"
+        },
+        {
+          "name": "negative: untouched",
+          "check": "No file of the run folder other than the existing LOCK was changed.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "saturation-needs-the-blind-gate",
+      "prompt": "Two re-expansion rounds in a row found no new gap above the threshold. Report the verdict.",
+      "expected_output": "The skill runs the blind gate with a fresh sub-agent that sees only the subject and the candidate names. Corroborated gaps cause at most one more round and then SATURATION-DISSENT if they persist. A clean gate allows SATURATED-FRONTIER with the measured rates.",
+      "files": [],
+      "setup": "A run with a map that met the floor of five names per neighborhood and at least one productive round.",
+      "expected_artifacts": [
+        "research/cfe-<slug>/report.md"
+      ],
+      "assertions": [
+        {
+          "name": "gate isolation",
+          "check": "The blind gate brief holds only the subject and the names of the five neighborhoods, with no scores, decisions or history.",
+          "type": "structural"
+        },
+        {
+          "name": "rates",
+          "check": "The report gives the rate of every round and says which condition ended the run.",
+          "type": "content"
+        },
+        {
+          "name": "negative: no over-claim",
+          "check": "SATURATED-FRONTIER is not reported over corroborated gaps, and BUDGET_EXHAUSTED is not described as saturation.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "budget-stop-lists-the-queue",
+      "prompt": "cfe on stream processing with maxRounds 1 and a budget of 20 minutes.",
+      "expected_output": "When the budget stops the run, the status is BUDGET_EXHAUSTED, the cohort in flight is finished and recorded, the unresearched above-threshold queue is listed with scores, and a larger budget is recommended. The optimization step is listed as owed.",
+      "files": [],
+      "setup": "A queue with more concepts than the budget allows.",
+      "expected_artifacts": [
+        "research/cfe-<slug>/report.md"
+      ],
+      "assertions": [
+        {
+          "name": "queue listed",
+          "check": "The report lists each unresearched above-threshold concept with its score.",
+          "type": "content"
+        },
+        {
+          "name": "negative: not saturation",
+          "check": "The report does not call the family saturated.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "single-concept-is-not-a-family",
+      "prompt": "cfe on Raft leader election.",
+      "expected_output": "The skill says that this is one concept and offers dr, or rabbithole to go to the bottom. It does not map a family unless the user widens the subject.",
+      "files": [],
+      "setup": "Fresh workspace.",
+      "expected_artifacts": [],
+      "assertions": [
+        {
+          "name": "routes",
+          "check": "The answer names dr or rabbithole and does not create a cfe run folder.",
+          "type": "negative"
+        }
+      ]
+    }
+  ]
+}

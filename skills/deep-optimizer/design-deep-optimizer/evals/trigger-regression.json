@@ -1,0 +1,122 @@
+[
+  {
+    "query": "evaluate and validate our assertion test suite coverage",
+    "should_trigger": false
+  },
+  {
+    "query": "run autonomous eval convergence loop on this new skill",
+    "should_trigger": false
+  },
+  {
+    "query": "optimize this system prompt for customer support interactions",
+    "should_trigger": false
+  },
+  {
+    "query": "review and critique this runbook document in place",
+    "should_trigger": false
+  },
+  {
+    "query": "audit our git commit history for security disclosures",
+    "should_trigger": false
+  },
+  {
+    "query": "format these markdown tables using prettier",
+    "should_trigger": false
+  },
+  {
+    "query": "scaffold a new repository structure with CI actions",
+    "should_trigger": false
+  },
+  {
+    "query": "one-shot review of git diff on branch fix-login",
+    "should_trigger": false
+  },
+  {
+    "query": "benchmark LLM token throughput on metal accelerator",
+    "should_trigger": false
+  },
+  {
+    "query": "tune this slow postgresql query execution plan",
+    "should_trigger": false
+  },
+  {
+    "query": "Critique the visual hierarchy of this brand asset.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run deso on this logo mockup.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review only the typography and spacing in this screenshot.",
+    "should_trigger": true
+  },
+  {
+    "query": "Improve the color palette of this existing graphic.",
+    "should_trigger": true
+  },
+  {
+    "query": "Critique this landing page visually, without auditing its user journey.",
+    "should_trigger": true
+  },
+  {
+    "query": "Check this component design against our supplied brand tokens.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the visual composition of this product mockup.",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me locatable visual findings for this screenshot.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit and fix the typography in this editable HTML component.",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare this banner design with the brand specification.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit checkout workflows, keyboard interactions and accessibility together.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a new dashboard design from scratch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Compute one contrast ratio for these two colors.",
+    "should_trigger": false
+  },
+  {
+    "query": "Debug the payment submission logic in this component.",
+    "should_trigger": false
+  },
+  {
+    "query": "Polish this design-review prose document.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize the skill evaluation suite for design critique.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review the aesthetic quality of my wildlife photograph.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix a production system prompt for an image model.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rebalance the entire frontend skill taxonomy.",
+    "should_trigger": false
+  },
+  {
+    "query": "Run a participant usability study on this app.",
+    "should_trigger": false
+  }
+]

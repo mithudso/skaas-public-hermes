@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Check this llms-facts.txt against its source anchors.",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does our llms-full.txt break under the family grammar?",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit the size ladder across llms-small.txt, llms.txt and llms-full.txt.",
+    "should_trigger": true
+  },
+  {
+    "query": "Use /llms-txt-tooling llms-deep-optimizer on this existing API documentation index.",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a topical llms file from these uncategorized facts.",
+    "should_trigger": true
+  },
+  {
+    "query": "Verify the serving headers and links for our published llms.txt.",
+    "should_trigger": true
+  },
+  {
+    "query": "Repair the missing references in this llms family.",
+    "should_trigger": true
+  },
+  {
+    "query": "The routing map in llms-small.txt points to the wrong items; tune it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit support for each entry in our existing llms-facts.txt.",
+    "should_trigger": true
+  },
+  {
+    "query": "Check whether readers can navigate our documentation using this llms index.",
+    "should_trigger": true
+  },
+  {
+    "query": "Crawl this website to generate its first llms family.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit the SKILL.md description and trigger clauses.",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve the system prompt for the assistant that reads llms.txt.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit our full site for organic-search ranking issues.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this ordinary user-facing README for tone.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a sitemap for Google indexing.",
+    "should_trigger": false
+  },
+  {
+    "query": "Inspect a SQL EXPLAIN plan for the vector retrieval backend.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize every concept pack in our concept tree using its page-kind ledger.",
+    "should_trigger": false
+  },
+  {
+    "query": "Measure the embedding model's latency with a GPU benchmark.",
+    "should_trigger": false
+  },
+  {
+    "query": "Extract OCR text from an image to a fresh plain text file.",
+    "should_trigger": false
+  }
+]

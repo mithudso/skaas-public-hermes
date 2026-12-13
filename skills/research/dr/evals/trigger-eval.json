@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Research TCP congestion control properly and build me an expert skill from sources I can audit.",
+    "should_trigger": true
+  },
+  {
+    "query": "/dr Raft leader election, standard depth",
+    "should_trigger": true
+  },
+  {
+    "query": "Do a deep research run on Bloom filters with quotes for every claim and tell me where sources disagree.",
+    "should_trigger": true
+  },
+  {
+    "query": "I need a sourced report on the HTTP/3 loss recovery rules where each sentence points to its exact quote.",
+    "should_trigger": true
+  },
+  {
+    "query": "go exhaustive on how DNS negative caching works, saturate it, and install the result as a skill",
+    "should_trigger": true
+  },
+  {
+    "query": "Refresh the research on QUIC connection migration; the last run is three months old.",
+    "should_trigger": true
+  },
+  {
+    "query": "What is the default initial congestion window in Linux?",
+    "should_trigger": false
+  },
+  {
+    "query": "Map the whole networking field and tell me which concepts are missing from my skills.",
+    "should_trigger": false
+  },
+  {
+    "query": "Go as deep as you can on one idea: how Raft handles log compaction, pass after pass.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this PDF for me.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a README for my project.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize my SKILL.md description so it triggers more reliably.",
+    "should_trigger": false
+  }
+]

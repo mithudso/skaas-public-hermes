@@ -1,0 +1,2590 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "delta": "Initial 240-method whole-application catalog",
+  "scope_note": "A comprehensive extensible operational taxonomy, not an assertion of every possible evaluation technique or a formal compliance standard. Methods overlap deliberately; deduplicate findings by root cause. Selection controls applicability, never evidence quality.",
+  "inheritance": "Each method inherits all family fields; its question, evidence, approach and verify fields refine rather than replace the family contract. Missing inherited prerequisites remain evidence gaps.",
+  "families": [
+    {
+      "id": "F01",
+      "name": "Purpose, positioning and product strategy",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Product brief, existing decisions, actual supported capabilities and available demand evidence.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A documented primary job, promise or supported audience is contradicted by actual capability, causing a concrete wrong choice or failed outcome.",
+      "repairs": "Clarify a promise, align capability to an evidenced job, retire a misleading claim, or simplify the target outcome.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F01.01",
+          "name": "Jobs-to-be-done mapping",
+          "question": "Does the app complete the job users acquired it for?",
+          "evidence": "Existing job statements and observed complete flows",
+          "verify": "Replay the primary job through its result",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.02",
+          "name": "Value-proposition fit",
+          "question": "Do promises match delivered value?",
+          "evidence": "Published promises paired with actual outcomes",
+          "verify": "Verify each material promise against behavior",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.03",
+          "name": "Audience and segment fit",
+          "question": "Can each supported segment achieve its stated job?",
+          "evidence": "Role requirements and segment-specific journeys",
+          "verify": "Replay representative supported segments",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.04",
+          "name": "Problem-solution traceability",
+          "question": "Does each major capability solve an evidenced problem?",
+          "evidence": "Requirement-to-capability map and source needs",
+          "verify": "Trace changed capability to need and acceptance",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.05",
+          "name": "Differentiation and alternatives",
+          "question": "What makes this preferable to existing alternatives?",
+          "evidence": "Documented buying reasons and comparable workflows",
+          "verify": "Verify supported differences without invented comparisons",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.06",
+          "name": "Outcome and guardrail alignment",
+          "question": "Can the app improve its goal without harming constraints?",
+          "evidence": "Outcome definitions and safety/cost guardrails",
+          "verify": "Check both outcome proxy and guardrails",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.07",
+          "name": "Product coherence review",
+          "question": "Do components form a comprehensible complete product?",
+          "evidence": "Purpose, component boundaries and cross-surface behavior",
+          "verify": "Walk one job spanning component boundaries",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F01.08",
+          "name": "Roadmap-to-reality review",
+          "question": "Are committed capabilities usable or misleadingly advertised?",
+          "evidence": "Existing commitments and delivery state",
+          "verify": "Demonstrate each in-scope committed capability",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "name": "User research and needs discovery",
+      "selection": "study",
+      "applicability": "All scoped applications",
+      "prerequisites": "Existing authorized research or an explicitly authorized study with appropriate participants and data.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Credible user evidence shows a repeated material unmet need or task failure; a hypothesis alone is not a confirmed finding.",
+      "repairs": "Repair the evidenced job failure, simplify the workflow, or create the smallest justified capability.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F02.01",
+          "name": "Contextual inquiry",
+          "question": "Where does real work depart from the designed workflow?",
+          "evidence": "Consented observations in the actual work context",
+          "verify": "Reobserve the changed task with real participants",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F02.02",
+          "name": "Semi-structured interviews",
+          "question": "What recurring unmet needs explain user workarounds?",
+          "evidence": "Authorized interview notes with recruitment context",
+          "verify": "Trace the repair to supported needs",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F02.03",
+          "name": "Diary study",
+          "question": "What problems emerge across repeated real use?",
+          "evidence": "Dated participant diary entries and context",
+          "verify": "Compare longitudinal task episodes",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F02.04",
+          "name": "Usability task study",
+          "question": "Can intended users finish representative tasks?",
+          "evidence": "Observed task attempts, failures and completion times",
+          "verify": "Repeat tasks with actual participants",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F02.05",
+          "name": "Survey and satisfaction instruments",
+          "question": "Which reported problems recur in a defined population?",
+          "evidence": "Actual survey responses and instrument limitations",
+          "verify": "Use comparable instrument and report sample limits",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F02.06",
+          "name": "Support and feedback synthesis",
+          "question": "What needs recur across existing complaints and requests?",
+          "evidence": "Authorized tickets and feedback with source links",
+          "verify": "Verify the underlying issue and sample affected cases",
+          "approach": "inspection",
+          "selection": "study"
+        },
+        {
+          "id": "F02.07",
+          "name": "Behavioral cohort research",
+          "question": "Which groups encounter materially different outcomes?",
+          "evidence": "Authorized event data and cohort definitions",
+          "verify": "Repeat cohort analysis without causal overclaim",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F02.08",
+          "name": "Lost-customer and nonuser research",
+          "question": "Why do suitable users reject or abandon the app?",
+          "evidence": "Existing research or authorized interviews",
+          "verify": "Check whether supported rejection causes are addressed",
+          "approach": "study",
+          "selection": "study"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "name": "Capability completeness and feature decisions",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Current capability inventory, supported jobs, requirements and existing usage/feedback.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "An evidenced supported job lacks a necessary capability or a feature leads users to a materially incomplete result.",
+      "repairs": "Complete a workflow, add the smallest required capability, adjust defaults, or reject unsupported feature expansion.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F03.01",
+          "name": "Capability-to-job coverage",
+          "question": "Which supported jobs have missing steps or tools?",
+          "evidence": "Job/capability matrix and observed gaps",
+          "verify": "Complete each affected job end to end",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F03.02",
+          "name": "Requirement traceability",
+          "question": "Which explicit requirements lack acceptance evidence?",
+          "evidence": "Requirements mapped to running behavior",
+          "verify": "Exercise each affected requirement",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F03.03",
+          "name": "Feature adoption and utility",
+          "question": "Which existing features deliver little demonstrated value?",
+          "evidence": "Authorized usage and job evidence with coverage limits",
+          "verify": "Verify useful work remains possible after changes",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F03.04",
+          "name": "Missing-state analysis",
+          "question": "What important states lack usable behavior?",
+          "evidence": "State inventory and reproducible gaps",
+          "verify": "Test each affected state and transition",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F03.05",
+          "name": "Competitive gap analysis",
+          "question": "Which proven needs are served elsewhere but missing here?",
+          "evidence": "Comparable workflows and independent need evidence",
+          "verify": "Show the actual need is met without copying blindly",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F03.06",
+          "name": "Feature interaction analysis",
+          "question": "Do individually working capabilities conflict together?",
+          "evidence": "Cross-feature scenarios and settings combinations",
+          "verify": "Replay affected combinations",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F03.07",
+          "name": "Default and configuration review",
+          "question": "Do defaults serve supported common jobs safely?",
+          "evidence": "Fresh-install behavior and documented constraints",
+          "verify": "Verify fresh and existing configurations",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F03.08",
+          "name": "Opportunity cost and minimum solution",
+          "question": "Could a simpler change solve the same demonstrated need?",
+          "evidence": "Alternatives, effort/risk estimates and existing evidence",
+          "verify": "Check the selected solution meets acceptance with less burden",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "Simplification, subtraction and consolidation",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Current workflows, role contracts, dependency/capability inventory and available usage evidence.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A redundant step, capability or dependency demonstrably creates material rework, confusion, risk or avoidable cost.",
+      "repairs": "Remove a step, consolidate an equivalent capability, reduce choices, or retire safely with migration and fallback.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F04.01",
+          "name": "Feature pruning review",
+          "question": "Which features can be removed without losing supported jobs?",
+          "evidence": "Usage limits, role needs and dependency links",
+          "verify": "Replay retained jobs and removal fallback",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F04.02",
+          "name": "Duplicate capability consolidation",
+          "question": "Where do separate capabilities solve the same job inconsistently?",
+          "evidence": "Equivalent workflow comparisons and role contracts",
+          "verify": "Verify one coherent path preserves role differences",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F04.03",
+          "name": "Value-stream waste analysis",
+          "question": "Where do waiting and handoffs add no user value?",
+          "evidence": "Timed journey and handoff observations",
+          "verify": "Measure the same journey after simplification",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F04.04",
+          "name": "Choice and configuration reduction",
+          "question": "Which choices expose irrelevant implementation complexity?",
+          "evidence": "Decision points and user task requirements",
+          "verify": "Verify common jobs with fewer decisions",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F04.05",
+          "name": "Dependency subtraction",
+          "question": "Which external services or packages create avoidable operating burden?",
+          "evidence": "Dependency purpose, costs and failure dependencies",
+          "verify": "Verify retained capability without removed dependency",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F04.06",
+          "name": "Workflow step elimination",
+          "question": "Which steps can be removed without losing control or correctness?",
+          "evidence": "Before workflow, required controls and errors",
+          "verify": "Replay success, error and rollback paths",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F04.07",
+          "name": "Deprecation and migration review",
+          "question": "Can a capability retire without stranding users or data?",
+          "evidence": "Consumers, migration mapping and fallback",
+          "verify": "Exercise migration and retained access",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F04.08",
+          "name": "Complexity budget review",
+          "question": "Does total product complexity exceed its demonstrated benefit?",
+          "evidence": "Capability inventory, support burden and decision count",
+          "verify": "Compare task burden and retained outcomes",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "End-to-end journeys and service handoffs",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Supported journeys, source/runtime access where available, role boundaries and failure cases.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A user cannot reach a supported result reliably, must reenter known data, or loses context across a material handoff.",
+      "repairs": "Join broken steps, preserve context, reduce handoffs, and provide cancellation/recovery.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F05.01",
+          "name": "Journey mapping",
+          "question": "Where does the full path from entry to result break?",
+          "evidence": "Observed journey stages and outcomes",
+          "verify": "Replay the full affected journey",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F05.02",
+          "name": "Service blueprinting",
+          "question": "Which backstage operation prevents a frontstage promise?",
+          "evidence": "User actions mapped to workers and human handoffs",
+          "verify": "Verify each dependency in the promised service",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F05.03",
+          "name": "Cross-channel continuity",
+          "question": "Does state survive a move between supported surfaces?",
+          "evidence": "Browser, CLI, email or device handoff evidence",
+          "verify": "Continue the same task across supported surfaces",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F05.04",
+          "name": "Handoff and queue analysis",
+          "question": "Where does work wait or lose an accountable owner?",
+          "evidence": "Queue timestamps, assignment rules and stalled cases",
+          "verify": "Verify routing, ownership and overdue recovery",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F05.05",
+          "name": "Exception-path walkthrough",
+          "question": "Can a user recover from predictable failures?",
+          "evidence": "Reproduced invalid, denied and interrupted states",
+          "verify": "Complete recovery without unsafe repetition",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F05.06",
+          "name": "Cancellation and undo review",
+          "question": "Can users stop or reverse actions where promised?",
+          "evidence": "Running cancellation/undo behavior and data state",
+          "verify": "Verify cancellation and resulting state",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F05.07",
+          "name": "Long-running job lifecycle",
+          "question": "Can users see progress, resume and understand terminal states?",
+          "evidence": "Actual job lifecycle and restart/cancel evidence",
+          "verify": "Exercise completion, failure, interruption and resume",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F05.08",
+          "name": "Exit and offboarding journey",
+          "question": "Can users leave with promised data and control?",
+          "evidence": "Account closure, export and retention behavior",
+          "verify": "Verify export, revocation and documented retention",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "name": "Onboarding, activation and time to value",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Install/signup entry points, supported setup paths and first-value definitions.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported new user cannot reach first value or must overcome demonstrably unnecessary setup friction.",
+      "repairs": "Repair setup, stage complexity, provide truthful examples and make first success repeatable.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F06.01",
+          "name": "Fresh-start walkthrough",
+          "question": "Can a new installation complete the first useful job?",
+          "evidence": "Clean-profile setup and first-result evidence",
+          "verify": "Replay from a fresh supported state",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F06.02",
+          "name": "Time-to-first-value measurement",
+          "question": "Where is first value delayed?",
+          "evidence": "Timed setup-to-result trace and baseline",
+          "verify": "Retime the same supported path",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F06.03",
+          "name": "Progressive disclosure review",
+          "question": "Does onboarding demand choices before they are relevant?",
+          "evidence": "Setup choices mapped to actual use",
+          "verify": "Reach first value before advanced configuration",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F06.04",
+          "name": "Sample-data and sandbox review",
+          "question": "Can users learn safely with meaningful examples?",
+          "evidence": "Sample workflows, isolation and cleanup behavior",
+          "verify": "Verify examples work and cannot affect real assets",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F06.05",
+          "name": "Permission timing review",
+          "question": "Are permissions requested when users understand their purpose?",
+          "evidence": "Actual prompts and feature needs",
+          "verify": "Verify least-needed permissions at the relevant step",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F06.06",
+          "name": "Import and migration onboarding",
+          "question": "Can intended users bring existing work across?",
+          "evidence": "Supported source data and import/error samples",
+          "verify": "Verify mappings, errors, duplicates and restart",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F06.07",
+          "name": "Activation funnel diagnosis",
+          "question": "Where do users abandon before first value?",
+          "evidence": "Authorized event funnel with denominator and time window",
+          "verify": "Compare the defined funnel with limits",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F06.08",
+          "name": "Returning-user reentry",
+          "question": "Can a returning user resume after long absence?",
+          "evidence": "Expired sessions, changed setup and stored state",
+          "verify": "Resume safely without repeating all onboarding",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "name": "Usability and information architecture",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Supported interaction surfaces, terminology, navigation and representative tasks.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Demonstrated ambiguity, poor discoverability or excessive interaction prevents or burdens a supported task.",
+      "repairs": "Clarify labels, group around tasks, expose the next step and reduce cognitive load.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F07.01",
+          "name": "Heuristic evaluation",
+          "question": "Which established usability principles reveal a concrete task problem?",
+          "evidence": "Locatable interaction behavior and task consequence",
+          "verify": "Replay the task and verify the repaired behavior",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.02",
+          "name": "Cognitive walkthrough",
+          "question": "Can a novice infer and complete each next action?",
+          "evidence": "Step-by-step task and action visibility",
+          "verify": "Complete the task without hidden knowledge",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.03",
+          "name": "Information architecture audit",
+          "question": "Does navigation reflect user jobs and concepts?",
+          "evidence": "Navigation paths and task/content map",
+          "verify": "Locate representative capabilities and content",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.04",
+          "name": "Terminology and mental-model review",
+          "question": "Do names match concepts users must act on?",
+          "evidence": "Terms, definitions and observed ambiguity",
+          "verify": "Verify consistent interpretation across surfaces",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.05",
+          "name": "Discoverability and affordance review",
+          "question": "Can users identify available actions and their consequences?",
+          "evidence": "Visible controls, states and observed task attempts",
+          "verify": "Find and invoke the intended action",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.06",
+          "name": "Error-message actionability",
+          "question": "Do failures explain the problem and usable recovery?",
+          "evidence": "Actual error messages and recovery actions",
+          "verify": "Induce error and complete recovery",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.07",
+          "name": "Interaction consistency review",
+          "question": "Do similar actions behave consistently across the app?",
+          "evidence": "Cross-surface action/state comparisons",
+          "verify": "Replay comparable actions in affected surfaces",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F07.08",
+          "name": "Task-efficiency benchmark",
+          "question": "How much effort does a known job require?",
+          "evidence": "Defined task, action count and time baseline",
+          "verify": "Repeat the same task under comparable conditions",
+          "approach": "measurement",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "name": "Accessibility and inclusive use",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Supported input/output modalities, scoped interfaces and current applicable accessibility criteria.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported group or input modality is excluded or an applicable requirement fails with a concrete task consequence.",
+      "repairs": "Repair semantics, input access, presentation, alternative paths and recovery without weakening other users' control.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F08.01",
+          "name": "Keyboard and nonpointer access",
+          "question": "Can users complete tasks without a pointer?",
+          "evidence": "Actual focus order, shortcuts and task replay",
+          "verify": "Complete affected jobs using keyboard only",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F08.02",
+          "name": "Assistive-technology testing",
+          "question": "Do semantic output and announcements support the task?",
+          "evidence": "Accessibility tree and actual assistive-tool behavior",
+          "verify": "Replay with relevant assistive technology",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F08.03",
+          "name": "Visual presentation measurement",
+          "question": "Are relevant contrast, sizing and zoom criteria met?",
+          "evidence": "Computed values, rendered states and applicability checks",
+          "verify": "Measure changed states and inspect exceptions",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F08.04",
+          "name": "Cognitive accessibility review",
+          "question": "Do instructions and memory demands exclude supported users?",
+          "evidence": "Task language, cognitive load and recovery demands",
+          "verify": "Complete tasks with clearer cues and preserved context",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F08.05",
+          "name": "Reduced motion and sensory control",
+          "question": "Can users control motion, sound and sensory effects?",
+          "evidence": "Actual preferences, controls and resulting behavior",
+          "verify": "Verify supported reduced/silent modes",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F08.06",
+          "name": "Alternative input and ergonomics",
+          "question": "Do supported touch, voice or switch paths work?",
+          "evidence": "Real input paths and target geometry",
+          "verify": "Replay representative alternate-input tasks",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F08.07",
+          "name": "Inclusive edge-condition walkthrough",
+          "question": "Can users proceed with slow input or constrained environments?",
+          "evidence": "Timeouts, interruption and accommodation behavior",
+          "verify": "Verify recovery without data loss or exclusion",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F08.08",
+          "name": "Accessible output and documentation",
+          "question": "Can users consume generated output and help accessibly?",
+          "evidence": "Exports, help structure and supported formats",
+          "verify": "Verify output semantics and alternative access",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "name": "Functional behavior and correctness",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Documented rules, actual input/output behavior, test commands and safe representative data.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported operation produces a wrong result, loses state or violates an explicit invariant.",
+      "repairs": "Repair the rule or transition with a meaningful regression and preserve valid behavior.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F09.01",
+          "name": "Acceptance and end-to-end testing",
+          "question": "Does each core job meet its acceptance criterion?",
+          "evidence": "Completed end-to-end checks and observed outputs",
+          "verify": "Repeat the same job and failure paths",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.02",
+          "name": "Boundary-value and equivalence testing",
+          "question": "Do valid and invalid input classes behave correctly?",
+          "evidence": "Boundary cases and expected rule outcomes",
+          "verify": "Retest boundaries and representative classes",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.03",
+          "name": "State-machine testing",
+          "question": "Are transitions valid across operation histories?",
+          "evidence": "State model and observed transition traces",
+          "verify": "Verify legal transitions and rejected illegal transitions",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.04",
+          "name": "Property and invariant testing",
+          "question": "Do domain invariants hold across varied inputs?",
+          "evidence": "Named invariants and generated-case results",
+          "verify": "Repeat the invariant checks on changed code",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.05",
+          "name": "Fuzz and malformed-input testing",
+          "question": "Can malformed input corrupt or destabilize behavior?",
+          "evidence": "Authorized local fuzz cases and failure traces",
+          "verify": "Replay minimized failures and bounded fuzz suite",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.06",
+          "name": "Differential and reference testing",
+          "question": "Do outputs agree with a trusted reference where required?",
+          "evidence": "Comparable outputs and reference limitations",
+          "verify": "Compare the repaired result against the same reference",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.07",
+          "name": "Concurrency and race testing",
+          "question": "Do simultaneous actions preserve intended outcomes?",
+          "evidence": "Controlled interleavings and resulting state",
+          "verify": "Replay collisions, retries and duplicate requests",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F09.08",
+          "name": "Regression and test-effectiveness review",
+          "question": "Would existing tests catch meaningful product failures?",
+          "evidence": "Known bug replay, coverage gaps and mutation evidence",
+          "verify": "Demonstrate meaningful failure detection",
+          "approach": "measurement",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "name": "Data lifecycle, integrity and portability",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Data contracts, representative records, storage boundaries and recovery/export requirements.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Data becomes wrong, stale, lost, duplicated or inaccessible in a supported lifecycle.",
+      "repairs": "Repair validation, ownership, transactions, versioning, recovery or portable exports.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F10.01",
+          "name": "Data lineage and provenance",
+          "question": "Can material results be traced to their inputs?",
+          "evidence": "Source identifiers, transformations and result lineage",
+          "verify": "Trace a changed result to exact inputs",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F10.02",
+          "name": "Input validation and data quality",
+          "question": "Do bad or missing values receive explicit handling?",
+          "evidence": "Representative invalid/stale records and results",
+          "verify": "Retest validity, freshness and completeness",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F10.03",
+          "name": "Transactional integrity",
+          "question": "Can partial work create inconsistent state?",
+          "evidence": "Failure injection and commit/rollback evidence",
+          "verify": "Verify atomic behavior and recovery",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F10.04",
+          "name": "Idempotency and duplicate handling",
+          "question": "Does replay duplicate effects or records?",
+          "evidence": "Repeated-operation traces and durable identities",
+          "verify": "Replay duplicates and compare final state",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F10.05",
+          "name": "Schema evolution and compatibility",
+          "question": "Can old and new data coexist safely?",
+          "evidence": "Versioned schemas and upgrade/downgrade samples",
+          "verify": "Verify migration and mixed-version behavior",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F10.06",
+          "name": "Backup and restore verification",
+          "question": "Can the promised data actually be restored?",
+          "evidence": "Real authorized restore drill and consistency results",
+          "verify": "Restore representative scoped data",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F10.07",
+          "name": "Retention and deletion lifecycle",
+          "question": "Does data age and disappear as documented?",
+          "evidence": "Retention rules, tombstones and downstream copies",
+          "verify": "Verify lifecycle propagation and exceptions",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F10.08",
+          "name": "Export and interoperability",
+          "question": "Can users retrieve usable complete data?",
+          "evidence": "Actual exports, metadata and consumer readback",
+          "verify": "Round-trip representative data with documented limits",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "name": "Integrations and ecosystem contracts",
+      "selection": "conditional",
+      "applicability": "An external, plugin, API, webhook, import or export integration exists or is explicitly required.",
+      "prerequisites": "Integration contracts, test/sandbox access and safe representative payloads.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported integration loses meaning, silently fails or causes duplicate/unauthorized effects.",
+      "repairs": "Repair contracts, authentication lifecycle, retries, limits and reconciliation.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F11.01",
+          "name": "Contract compatibility testing",
+          "question": "Do producer and consumer agree on payload meaning?",
+          "evidence": "Schema/version contracts and actual fixtures",
+          "verify": "Replay valid, invalid and changed contracts",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.02",
+          "name": "Authentication and token lifecycle",
+          "question": "Do expiry, revocation and rotation fail safely?",
+          "evidence": "Safe credential lifecycle traces without secrets",
+          "verify": "Exercise expiry, refresh, revoke and denial",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.03",
+          "name": "Webhook and event delivery",
+          "question": "Can events arrive late, duplicated or out of order safely?",
+          "evidence": "Authorized event traces and durable processing state",
+          "verify": "Replay duplicates, reordering and failures",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.04",
+          "name": "Rate-limit and quota behavior",
+          "question": "Does the app handle upstream limits without collapse?",
+          "evidence": "Sandbox limit responses and retry policy",
+          "verify": "Verify bounded backoff and visible degraded state",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.05",
+          "name": "Partial dependency outage",
+          "question": "What happens when one integration is unavailable?",
+          "evidence": "Fault simulations and user-visible outcomes",
+          "verify": "Verify fallback, isolation and recovery",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.06",
+          "name": "Data reconciliation across systems",
+          "question": "Can disagreement be detected and resolved?",
+          "evidence": "Versioned records and reconciliation results",
+          "verify": "Resolve seeded disagreement without double effects",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.07",
+          "name": "Version and deprecation readiness",
+          "question": "Will declared upstream changes break a promised job?",
+          "evidence": "Current official change notices and version inventory",
+          "verify": "Test affected supported versions",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F11.08",
+          "name": "Developer experience and extensibility",
+          "question": "Can intended integrators complete a supported integration?",
+          "evidence": "Working examples, error contracts and setup trace",
+          "verify": "Build a representative integration from its instructions",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "name": "Performance and resource efficiency",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Safe representative workloads, measured environment, existing targets or baseline.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Observed latency, throughput or resource cost materially impairs a supported job or breaches its documented target.",
+      "repairs": "Remove a demonstrated bottleneck, reduce work, cache safely or adjust resource use.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F12.01",
+          "name": "User-perceived latency profiling",
+          "question": "Where does the user wait for a usable result?",
+          "evidence": "End-to-end timing trace with environment",
+          "verify": "Retest the same task and workload",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.02",
+          "name": "Load and capacity testing",
+          "question": "Can the app serve its supported workload?",
+          "evidence": "Authorized load profile, latency and error rates",
+          "verify": "Repeat workload with guardrails",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.03",
+          "name": "Stress and breaking-point testing",
+          "question": "How does behavior degrade beyond normal capacity?",
+          "evidence": "Isolated overload trace and recovery results",
+          "verify": "Verify bounded degradation and recovery",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.04",
+          "name": "Soak and leak testing",
+          "question": "Does long use accumulate resource or reliability problems?",
+          "evidence": "Bounded duration trace, memory and handles",
+          "verify": "Repeat comparable duration and lifecycle",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.05",
+          "name": "Startup and cold-path profiling",
+          "question": "What delays a first or cold operation?",
+          "evidence": "Cold-start and warm-start timings",
+          "verify": "Repeat explicitly cold and warm paths",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.06",
+          "name": "Bottleneck and query profiling",
+          "question": "Which internal step dominates total task cost?",
+          "evidence": "Profiles, query plans and caller timing",
+          "verify": "Retest bottleneck and whole job",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.07",
+          "name": "Network and payload efficiency",
+          "question": "Is unnecessary transfer delaying or pricing out tasks?",
+          "evidence": "Request waterfall, payload size and cache behavior",
+          "verify": "Compare transfer and task completion",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F12.08",
+          "name": "Resource and battery efficiency",
+          "question": "Does useful work waste CPU, memory, disk or battery?",
+          "evidence": "Measured resource use under a defined job",
+          "verify": "Repeat resource measurement without reducing correctness",
+          "approach": "measurement",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "name": "Reliability, resilience and recovery",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Failure modes, scoped dependency map, existing reliability targets and safe fault environment.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported failure causes avoidable outage, data loss, uncontrolled retries or a failed recovery promise.",
+      "repairs": "Bound failures, isolate dependencies, preserve durable state and verify recovery.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F13.01",
+          "name": "Failure-mode and effects analysis",
+          "question": "Which failures threaten the primary user outcome?",
+          "evidence": "Failure map, consequence and existing controls",
+          "verify": "Exercise the repaired failure path",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F13.02",
+          "name": "Dependency failure and chaos testing",
+          "question": "Can expected dependency failures be contained?",
+          "evidence": "Authorized fault injection and observed blast radius",
+          "verify": "Repeat fault and verify isolation/recovery",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F13.03",
+          "name": "Recovery-time and recovery-point drill",
+          "question": "Can the app meet its actual recovery commitments?",
+          "evidence": "Timed authorized restore and loss measurements",
+          "verify": "Repeat the defined recovery drill",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F13.04",
+          "name": "Retry and circuit-breaker review",
+          "question": "Can failures amplify or duplicate effects?",
+          "evidence": "Retry traces, ambiguity rules and breaker state",
+          "verify": "Verify bounded retries and safe recovery",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F13.05",
+          "name": "Offline and degraded-mode behavior",
+          "question": "Can supported work continue or fail clearly under loss?",
+          "evidence": "Disconnected/reduced-service task replay",
+          "verify": "Verify explicit degraded state and recovery",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F13.06",
+          "name": "Restart and crash consistency",
+          "question": "Does restart preserve acknowledged work and ownership?",
+          "evidence": "Interrupted work and durable state after restart",
+          "verify": "Replay crash/restart at critical boundaries",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F13.07",
+          "name": "Reliability objective and error budget",
+          "question": "Do measured availability and failures match promises?",
+          "evidence": "Actual objective, population and error budget data",
+          "verify": "Recalculate with consistent windows",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F13.08",
+          "name": "Disaster and dependency concentration",
+          "question": "Can one location or vendor failure stop essential jobs?",
+          "evidence": "Recovery plans, dependency concentration and drills",
+          "verify": "Verify the scoped fallback is usable",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F14",
+      "name": "Security, permissions and abuse resistance",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Threat boundaries, supported roles, safe test environment and actual authorization constraints.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "An evidenced path permits unauthorized access, harmful effects or loss of integrity/confidentiality.",
+      "repairs": "Repair authorization, validation, isolation or abuse controls while preserving legitimate workflows.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F14.01",
+          "name": "Threat modeling and attack surfaces",
+          "question": "Where can an actor cross a trust boundary?",
+          "evidence": "Assets, entry points, roles and data flows",
+          "verify": "Verify mitigations on the named threat path",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F14.02",
+          "name": "Authorization and tenant isolation",
+          "question": "Can one role or tenant access another's resources?",
+          "evidence": "Safe cross-role object/action tests",
+          "verify": "Retest explicit allow and deny cases",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F14.03",
+          "name": "Authentication and session behavior",
+          "question": "Do sessions establish and end identity as promised?",
+          "evidence": "Safe login, expiry, logout and revocation traces",
+          "verify": "Exercise lifecycle and recovery",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F14.04",
+          "name": "Secret and sensitive-data exposure",
+          "question": "Can secrets leak through logs, storage or output?",
+          "evidence": "Sanitized scans and actual data paths",
+          "verify": "Verify exposure is removed without printing secrets",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F14.05",
+          "name": "Input and output security testing",
+          "question": "Can untrusted data invoke unintended behavior?",
+          "evidence": "Authorized injection fixtures and sink evidence",
+          "verify": "Replay safe minimized exploit cases",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F14.06",
+          "name": "Abuse and adversarial workflow testing",
+          "question": "Can legitimate features be composed into harmful use?",
+          "evidence": "Bounded misuse scenarios and controls",
+          "verify": "Verify control plus legitimate task completion",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F14.07",
+          "name": "Dependency and supply-chain review",
+          "question": "Is an applicable exploitable component reachable?",
+          "evidence": "Current advisories, exact versions and reachability",
+          "verify": "Verify actual affected path and repaired build",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F14.08",
+          "name": "Security recovery and incident readiness",
+          "question": "Can owners detect, contain and recover an incident?",
+          "evidence": "Runbooks, audit events and scoped drills",
+          "verify": "Exercise containment and recovery safely",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "name": "Privacy and data governance",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Actual personal/sensitive data flows, applicable documented obligations and retention/consent rules.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A real data flow violates an applicable obligation, stated purpose or user control and creates concrete exposure.",
+      "repairs": "Minimize collection, repair boundaries, enforce lifecycle and make controls truthful.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F15.01",
+          "name": "Data-flow and inventory review",
+          "question": "What sensitive data exists and where does it go?",
+          "evidence": "Field-level collection, storage and recipients",
+          "verify": "Trace changed flows to authorized purposes",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.02",
+          "name": "Data minimization review",
+          "question": "Which collected fields lack a necessary purpose?",
+          "evidence": "Purpose-to-field map and actual use",
+          "verify": "Verify jobs work with reduced collection",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.03",
+          "name": "Consent and preference behavior",
+          "question": "Do choices actually control applicable collection/use?",
+          "evidence": "Actual opt-in/opt-out state and downstream behavior",
+          "verify": "Replay preference changes and persistence",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.04",
+          "name": "Deletion and access-request handling",
+          "question": "Can promised access/deletion propagate correctly?",
+          "evidence": "Authorized request workflow and downstream state",
+          "verify": "Verify identity, completeness and propagation",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.05",
+          "name": "Data residency and transfer review",
+          "question": "Do real flows match required location boundaries?",
+          "evidence": "Deployment/processor locations and actual routing",
+          "verify": "Verify applicable transfer constraints",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.06",
+          "name": "Telemetry and logging privacy",
+          "question": "Can diagnostics collect unnecessary sensitive content?",
+          "evidence": "Sanitized event schemas and sampled safe logs",
+          "verify": "Verify redaction/minimization and diagnostic utility",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.07",
+          "name": "Processor and retention governance",
+          "question": "Do third-party storage and retention match stated terms?",
+          "evidence": "Current configured processors and retention controls",
+          "verify": "Verify scoped settings and deletion paths",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F15.08",
+          "name": "Privacy threat and misuse analysis",
+          "question": "Can permitted data uses expose people unexpectedly?",
+          "evidence": "Context, linkage risks and realistic misuse cases",
+          "verify": "Verify reduced risk and retained user control",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "name": "Trust, transparency and responsible behavior",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Actual claims, status messages, user choices and relevant decision outputs.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "The app materially misleads users, hides consequences or denies meaningful control over a supported action.",
+      "repairs": "Make claims truthful, disclose uncertainty, remove coercive patterns and provide control/recourse.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F16.01",
+          "name": "Promise and claim verification",
+          "question": "Do labels, marketing and results match evidence?",
+          "evidence": "Claim-to-behavior/source comparisons",
+          "verify": "Verify changed claim and resulting behavior",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F16.02",
+          "name": "Status and uncertainty transparency",
+          "question": "Can users distinguish measured, estimated and unavailable results?",
+          "evidence": "Actual status, confidence and freshness output",
+          "verify": "Exercise measured, stale and missing data cases",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F16.03",
+          "name": "Dark-pattern and coercion review",
+          "question": "Are choices manipulated against users' stated interests?",
+          "evidence": "Actual consent, cancellation and purchase flows",
+          "verify": "Complete legitimate choices without hidden friction",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F16.04",
+          "name": "Explainability and provenance review",
+          "question": "Can material results be understood and traced?",
+          "evidence": "Source links, rule explanations and decision context",
+          "verify": "Trace and explain representative outputs",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F16.05",
+          "name": "Fairness and exclusion analysis",
+          "question": "Do supported groups face unjustified materially different outcomes?",
+          "evidence": "Authorized disaggregated evidence with sample limits",
+          "verify": "Repeat valid group comparisons without invented demographics",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F16.06",
+          "name": "User control and recourse",
+          "question": "Can users contest, correct or reverse material outcomes?",
+          "evidence": "Appeal, correction and recovery flows",
+          "verify": "Exercise correction and accountable resolution",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F16.07",
+          "name": "Expectation and surprise testing",
+          "question": "Do actions have visible predictable consequences?",
+          "evidence": "Preview/confirmation behavior and outcome comparisons",
+          "verify": "Verify the disclosed outcome matches the action",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F16.08",
+          "name": "Reputation and trust-repair readiness",
+          "question": "Can a failure be explained honestly and remedied?",
+          "evidence": "Existing incident patterns, support paths and remedies",
+          "verify": "Replay factual communication and recovery workflow",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "name": "Operations and observability",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Actual operating model, available telemetry, owners, safe diagnostics and existing objectives.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A material failure cannot be detected, diagnosed or assigned before it harms a supported outcome, or operations impose demonstrated avoidable toil.",
+      "repairs": "Add actionable signals, improve ownership, automate safe diagnosis or remove noisy/manual work.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F17.01",
+          "name": "Service-level indicators",
+          "question": "Can operators measure the promised user outcome?",
+          "evidence": "Actual success/error/latency definitions and data",
+          "verify": "Verify indicator reflects real task outcomes",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F17.02",
+          "name": "End-to-end tracing",
+          "question": "Can a failing job be followed across components?",
+          "evidence": "Correlated request/job identifiers and traces",
+          "verify": "Diagnose a seeded scoped failure",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F17.03",
+          "name": "Actionable alert review",
+          "question": "Do alerts identify material user harm with an owner?",
+          "evidence": "Existing alerts, actual incidents and routing",
+          "verify": "Trigger a safe signal and verify routing",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F17.04",
+          "name": "Log usefulness and hygiene",
+          "question": "Do logs explain faults without secrets or overwhelming noise?",
+          "evidence": "Safe structured logs and diagnostic replay",
+          "verify": "Diagnose the same fault with sanitized output",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F17.05",
+          "name": "Operational toil measurement",
+          "question": "Which repeated manual work consumes material effort?",
+          "evidence": "Existing work records and timed operations",
+          "verify": "Compare time/rework for the same operation",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F17.06",
+          "name": "Runbook execution",
+          "question": "Can an authorized operator follow recovery instructions?",
+          "evidence": "Actual command behavior and scoped runbook drill",
+          "verify": "Complete the recovery using the runbook",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F17.07",
+          "name": "Ownership and escalation mapping",
+          "question": "Does each critical dependency have accountable response?",
+          "evidence": "Service map, owners and existing escalation paths",
+          "verify": "Route a representative failure without sending unapproved messages",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F17.08",
+          "name": "Cost and anomaly visibility",
+          "question": "Can operators detect harmful spend or usage changes?",
+          "evidence": "Existing spend/resource telemetry and anomalies",
+          "verify": "Verify a scoped anomalous condition is visible",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "name": "Support and service quality",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Existing help, supported service commitments and authorized support records where available.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A user cannot resolve a material problem or the support process repeatedly loses necessary context or ownership.",
+      "repairs": "Repair self-service, diagnostics, routing and handoffs with preserved privacy.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F18.01",
+          "name": "Self-service help task testing",
+          "question": "Can users solve common documented problems unaided?",
+          "evidence": "Actual help content and reproduced problems",
+          "verify": "Resolve representative problems using the help",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.02",
+          "name": "Support-ticket root-cause review",
+          "question": "Which repeated support cases reveal fixable product failures?",
+          "evidence": "Authorized ticket samples with source context",
+          "verify": "Replay and repair the underlying failure",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.03",
+          "name": "Diagnostic bundle usability",
+          "question": "Can users share useful diagnostics safely?",
+          "evidence": "Actual diagnostic output and redaction behavior",
+          "verify": "Diagnose a problem without exposing secrets",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.04",
+          "name": "Support handoff continuity",
+          "question": "Does useful context survive escalation?",
+          "evidence": "Case state, context requirements and handoff records",
+          "verify": "Complete a representative escalation",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.05",
+          "name": "Service commitment verification",
+          "question": "Can actual support behavior meet stated commitments?",
+          "evidence": "Published commitments and available actual records",
+          "verify": "Verify required routing/timing with limits",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.06",
+          "name": "Feedback-to-fix closure",
+          "question": "Are resolved problems communicated and protected from recurrence?",
+          "evidence": "Issue-to-change-to-acceptance links",
+          "verify": "Trace a fixed complaint to verified behavior",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.07",
+          "name": "Documentation task coverage",
+          "question": "Does help cover actual supported tasks and failure paths?",
+          "evidence": "Task/help matrix and running examples",
+          "verify": "Perform the documented task from instructions",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F18.08",
+          "name": "Community and peer-support health",
+          "question": "Can users find accurate maintained shared help where offered?",
+          "evidence": "Existing channels, moderation and stale guidance",
+          "verify": "Verify a representative answer against the current app",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F19",
+      "name": "Deployment, change and lifecycle management",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Established packaging/deployment paths, versioning, release authority and supported upgrade contracts.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A normal install, release, upgrade or rollback breaks a supported job or creates unobservable version/state mismatch.",
+      "repairs": "Repair packaging, migration, rollout controls and independent loaded-state acceptance.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F19.01",
+          "name": "Installability and first-run verification",
+          "question": "Does the delivered artifact install and start correctly?",
+          "evidence": "Actual fresh installation with loaded identity",
+          "verify": "Repeat supported install and first job",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.02",
+          "name": "Upgrade and migration testing",
+          "question": "Can an existing user upgrade without losing work?",
+          "evidence": "Representative prior-version state and upgrade trace",
+          "verify": "Verify data/settings and affected jobs",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.03",
+          "name": "Rollback and reversibility",
+          "question": "Can a failed release be reverted safely?",
+          "evidence": "Actual rollback capability and compatibility boundaries",
+          "verify": "Exercise authorized rollback with retained state",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.04",
+          "name": "Deployment reproducibility",
+          "question": "Can the reviewed source produce the delivered artifact?",
+          "evidence": "Source/build/dependency identifiers and artifact hashes",
+          "verify": "Reproduce or trace the deployed artifact",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.05",
+          "name": "Progressive delivery safeguards",
+          "question": "Can material regressions be detected and contained?",
+          "evidence": "Existing rollout, flags and abort criteria",
+          "verify": "Verify scoped enable/disable and fallback",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.06",
+          "name": "Release acceptance and smoke tests",
+          "question": "Do release checks exercise real primary behavior?",
+          "evidence": "Completed required checks and installed journey replay",
+          "verify": "Run the actual delivered entry point",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.07",
+          "name": "Version and configuration drift",
+          "question": "Do running nodes match expected source and configuration?",
+          "evidence": "Loaded revisions and sanitized configuration identity",
+          "verify": "Compare actual loaded identity across scope",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F19.08",
+          "name": "Change communication and compatibility",
+          "question": "Can users understand material behavior/contract changes?",
+          "evidence": "Actual release notes, migration paths and consumers",
+          "verify": "Verify communication against changed behavior",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "name": "Economics, pricing and monetization",
+      "selection": "conditional",
+      "applicability": "The application has pricing, billing, paid access, cost allocation or an explicit economic decision in scope.",
+      "prerequisites": "Applicable business model, actual prices/costs, documented entitlements and authorized evidence.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "An observed billing/entitlement error or demonstrated avoidable cost materially harms users or viability; revenue speculation alone is insufficient.",
+      "repairs": "Repair billing/entitlements, reduce evidenced cost, simplify plans or prepare a justified bounded pricing decision.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F20.01",
+          "name": "Unit economics and cost to serve",
+          "question": "What does a successfully served job or customer cost?",
+          "evidence": "Actual cost allocation and workload denominators",
+          "verify": "Recalculate the same cost basis",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F20.02",
+          "name": "Pricing and value alignment",
+          "question": "Do existing plans map coherently to supported value?",
+          "evidence": "Published prices, entitlements and actual jobs",
+          "verify": "Verify transparent plan/value mapping",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F20.03",
+          "name": "Billing lifecycle testing",
+          "question": "Do charges, retries, refunds and cancellation behave correctly?",
+          "evidence": "Authorized sandbox billing traces and ledger state",
+          "verify": "Replay lifecycle without unauthorized real charges",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F20.04",
+          "name": "Entitlement consistency",
+          "question": "Do UI and service enforcement agree on purchased access?",
+          "evidence": "Role/plan permissions and actual allow/deny results",
+          "verify": "Test entitlement changes and expired access",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F20.05",
+          "name": "Conversion-friction diagnosis",
+          "question": "Where does a supported purchase path fail?",
+          "evidence": "Authorized funnel and actual checkout behavior",
+          "verify": "Replay repaired path and disclose evidence limits",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F20.06",
+          "name": "Price sensitivity research",
+          "question": "How does the actual audience evaluate proposed prices?",
+          "evidence": "Existing research or explicitly authorized study",
+          "verify": "Report real sample and bounded conclusions",
+          "approach": "study",
+          "selection": "study"
+        },
+        {
+          "id": "F20.07",
+          "name": "Revenue leakage and reconciliation",
+          "question": "Do actual service use and billing records reconcile?",
+          "evidence": "Authorized invoice/usage mappings and discrepancies",
+          "verify": "Resolve seeded/real scoped disagreement",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F20.08",
+          "name": "Total cost and make-or-buy",
+          "question": "Would an alternative reduce supported total operating burden?",
+          "evidence": "Actual vendor costs, migration and support estimates",
+          "verify": "Verify functional equivalence and actual cost change",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F21",
+      "name": "Acquisition, adoption and distribution",
+      "selection": "conditional",
+      "applicability": "Distribution, acquisition, public discovery or adoption of intended users is relevant to the commissioned outcome.",
+      "prerequisites": "Actual distribution channels, adoption goals and existing authorized analytics or research.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "An evidenced discoverability, installation or eligibility problem blocks appropriate users from reaching promised value.",
+      "repairs": "Repair distribution and truthful messaging, remove entry friction and instrument authorized outcomes.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F21.01",
+          "name": "Channel-to-value journey",
+          "question": "Can a suitable visitor reach the promised first result?",
+          "evidence": "Actual channel landing and activation path",
+          "verify": "Replay the same entry-to-value path",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.02",
+          "name": "Search and content discoverability",
+          "question": "Can intended users find accurate relevant public content?",
+          "evidence": "Actual indexed content and authorized search evidence",
+          "verify": "Verify relevant content availability and accuracy",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.03",
+          "name": "Distribution and marketplace readiness",
+          "question": "Can intended users acquire a valid supported build?",
+          "evidence": "Actual store/package constraints and available listings",
+          "verify": "Verify supported acquisition and install",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.04",
+          "name": "Audience eligibility and routing",
+          "question": "Are suitable users routed to the correct product path?",
+          "evidence": "Eligibility rules, entry states and destinations",
+          "verify": "Replay representative eligible/ineligible cases",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.05",
+          "name": "Acquisition funnel quality",
+          "question": "Which channel brings users who reach actual value?",
+          "evidence": "Authorized cohorts, denominators and time windows",
+          "verify": "Compare valid activation outcomes with limits",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.06",
+          "name": "Referral and sharing utility",
+          "question": "Does sharing help a real job without abusing contacts?",
+          "evidence": "Existing supported sharing flows and user needs",
+          "verify": "Verify privacy, control and recipient experience",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.07",
+          "name": "Landing promise continuity",
+          "question": "Does post-entry behavior fulfill the entry promise?",
+          "evidence": "Actual message-to-feature journey",
+          "verify": "Complete the promised job after entry",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F21.08",
+          "name": "Adoption barrier synthesis",
+          "question": "Which documented barriers explain non-adoption?",
+          "evidence": "Existing research, support and observed failures",
+          "verify": "Verify each confirmed barrier is repaired",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F22",
+      "name": "Engagement, retention and customer lifecycle",
+      "selection": "conditional",
+      "applicability": "The application has repeated-use, subscription, notification or customer-lifecycle jobs in scope.",
+      "prerequisites": "Real repeated-use jobs, lifecycle definitions and available authorized longitudinal evidence.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A documented repeated-use need is materially broken or actual lifecycle behavior traps, abandons or misleads users.",
+      "repairs": "Repair recurring value, reminders under authority, reentry, renewal or exit; avoid coercion.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F22.01",
+          "name": "Repeated-value analysis",
+          "question": "Does returning use deliver a real repeatable benefit?",
+          "evidence": "Repeated task outcomes and documented job frequency",
+          "verify": "Verify the recurring job remains useful",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.02",
+          "name": "Retention cohort analysis",
+          "question": "Where do defined cohorts stop returning to value?",
+          "evidence": "Authorized longitudinal cohorts and censoring rules",
+          "verify": "Recompute consistent cohorts without causal overclaim",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.03",
+          "name": "Churn and lapse diagnosis",
+          "question": "What evidence explains loss of an appropriate user?",
+          "evidence": "Existing cancellation research and actual failures",
+          "verify": "Repair supported cause and separate prediction",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.04",
+          "name": "Notification and attention quality",
+          "question": "Do existing reminders serve users without overload?",
+          "evidence": "Actual notification rules, preferences and examples",
+          "verify": "Verify relevance, suppression and opt-out",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.05",
+          "name": "Habit and dependency ethics",
+          "question": "Does repeated-use design preserve user choice?",
+          "evidence": "Actual incentives, streaks and exit/control paths",
+          "verify": "Verify voluntary control and honest consequences",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.06",
+          "name": "Renewal and account lifecycle",
+          "question": "Do renewal, expiration and downgrade preserve promised access/data?",
+          "evidence": "Lifecycle rules and sandbox state transitions",
+          "verify": "Test renewal, lapse, downgrade and recovery",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.07",
+          "name": "Reactivation and stale-state recovery",
+          "question": "Can a lapsed user resume without stale assumptions?",
+          "evidence": "Expired state, migration and return-path behavior",
+          "verify": "Resume safely with current context",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F22.08",
+          "name": "Customer health and intervention quality",
+          "question": "Do existing health signals reflect actual risk/value?",
+          "evidence": "Authorized health criteria and real outcomes",
+          "verify": "Check signal meaning and avoid fabricated prediction",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F23",
+      "name": "Automation and process orchestration",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Existing manual/repeated processes, actual frequency/effort evidence and safe execution boundaries.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Repeated work creates demonstrated material toil, errors or delay and a justified controlled repair is feasible; novelty alone is insufficient.",
+      "repairs": "Eliminate unnecessary work before automating; build idempotent observable automation with exceptions and manual recovery.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F23.01",
+          "name": "Automation opportunity mapping",
+          "question": "Which repeatable steps cause measurable toil or errors?",
+          "evidence": "Timed work records, volume and error evidence",
+          "verify": "Compare the same process and total exception burden",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.02",
+          "name": "Eliminate-before-automate review",
+          "question": "Can the process or duplicate data entry disappear instead?",
+          "evidence": "Required controls and alternatives",
+          "verify": "Verify the job with the simpler retained process",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.03",
+          "name": "Rule and decision automation",
+          "question": "Are repeated decisions stable enough for explicit rules?",
+          "evidence": "Existing rules, exceptions and decision histories",
+          "verify": "Test valid, boundary and exception decisions",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.04",
+          "name": "Orchestration and dependency review",
+          "question": "Can steps run in a correct recoverable order?",
+          "evidence": "Dependency graph and execution traces",
+          "verify": "Replay partial failure, resume and cancellation",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.05",
+          "name": "Idempotency and retry economics",
+          "question": "Can retries duplicate effects or increase costs unboundedly?",
+          "evidence": "Stable identities, retry traces and cost evidence",
+          "verify": "Replay duplicates, ambiguity and bounded retry",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.06",
+          "name": "Human-in-the-loop exceptions",
+          "question": "Can uncertain work reach an accountable human with context?",
+          "evidence": "Exception queue, thresholds and handoff data",
+          "verify": "Route, resolve and resume a real scoped exception",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.07",
+          "name": "Automation observability and ownership",
+          "question": "Can owners detect and stop bad automation?",
+          "evidence": "Run history, kill/control path and owner mapping",
+          "verify": "Verify stop, diagnosis and safe resume",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F23.08",
+          "name": "Manual fallback and recovery",
+          "question": "Can essential work continue when automation fails?",
+          "evidence": "Fallback instructions and actual manual process",
+          "verify": "Complete the same essential job manually",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F24",
+      "name": "AI and intelligent capabilities",
+      "selection": "conditional",
+      "applicability": "AI/recommendation/prediction features exist or a documented need explicitly justifies evaluating one.",
+      "prerequisites": "Actual AI capability or documented unmet need, authorized evaluation data and known model/tool boundary.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Existing intelligent behavior demonstrably fails a material job, or a documented need justifies a tested minimal capability; AI absence is not a defect.",
+      "repairs": "Repair grounding, evaluation, control or fallback; prefer a simpler deterministic solution when sufficient.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F24.01",
+          "name": "AI necessity and baseline comparison",
+          "question": "Does intelligence solve the evidenced job better than a simpler baseline?",
+          "evidence": "Documented need and comparable deterministic baseline",
+          "verify": "Compare outcome, cost and failure burden",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.02",
+          "name": "Task-specific quality evaluation",
+          "question": "Does the model achieve the actual supported task?",
+          "evidence": "Representative authorized cases and rubric",
+          "verify": "Repeat meaningful task evaluation with limits",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.03",
+          "name": "Grounding and factual reliability",
+          "question": "Can material outputs be traced to credible current inputs?",
+          "evidence": "Retrieved sources, provenance and known-answer checks",
+          "verify": "Verify supported claims and refusal on missing support",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.04",
+          "name": "Adversarial and prompt-injection evaluation",
+          "question": "Can untrusted content alter authority or tools?",
+          "evidence": "Authorized injection fixtures and tool boundary traces",
+          "verify": "Replay attacks and legitimate tasks",
+          "approach": "measurement",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.05",
+          "name": "Tool-use and action safety",
+          "question": "Can model actions exceed scope or repeat ambiguous writes?",
+          "evidence": "Permissions, effect traces and confirmation rules",
+          "verify": "Verify allow/deny, ambiguity and recovery",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.06",
+          "name": "Uncertainty, abstention and fallback",
+          "question": "Does low confidence fail safely and remain useful?",
+          "evidence": "Known difficult cases and fallback behavior",
+          "verify": "Test supported abstention and deterministic/manual path",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.07",
+          "name": "Model drift, bias and monitoring",
+          "question": "Can quality changes or group disparities be detected?",
+          "evidence": "Versioned evals and valid population evidence",
+          "verify": "Compare versions/groups without invented statistical claims",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F24.08",
+          "name": "Inference economics and latency",
+          "question": "Do model cost and delay improve net task value?",
+          "evidence": "Actual request costs, latency and completed outcomes",
+          "verify": "Compare quality, cost and latency under same workload",
+          "approach": "measurement",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F25",
+      "name": "Platforms, devices and offline constraints",
+      "selection": "conditional",
+      "applicability": "Multiple environments, native lifecycle, device constraints or promised offline/sync behavior exist.",
+      "prerequisites": "Declared supported platforms/devices, distribution types and relevant environment access.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A declared supported environment materially fails a job or a promised offline/sync behavior loses work.",
+      "repairs": "Repair compatibility, lifecycle, synchronization or an honest support boundary.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F25.01",
+          "name": "Browser and engine compatibility",
+          "question": "Do supported engines preserve core behavior?",
+          "evidence": "Actual scoped browser task replay",
+          "verify": "Repeat supported browser cases",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.02",
+          "name": "Device and responsive behavior",
+          "question": "Can supported device classes complete jobs?",
+          "evidence": "Real/device-emulated states with limits",
+          "verify": "Verify affected device journeys",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.03",
+          "name": "Native lifecycle and background behavior",
+          "question": "Does sleep, resume or backgrounding preserve correctness?",
+          "evidence": "Actual lifecycle traces and state",
+          "verify": "Replay interruption, resume and ownership",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.04",
+          "name": "Offline-first and connectivity transitions",
+          "question": "Can promised work survive disconnect/reconnect?",
+          "evidence": "Network transition and durable-state evidence",
+          "verify": "Verify preserved work and explicit limits",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.05",
+          "name": "Synchronization and conflict resolution",
+          "question": "Can edits across devices reconcile without silent loss?",
+          "evidence": "Concurrent edits and conflict behavior",
+          "verify": "Replay conflict, merge and recovery",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.06",
+          "name": "Storage and environmental constraints",
+          "question": "Does limited disk/memory/permission fail clearly?",
+          "evidence": "Safe constrained-environment cases",
+          "verify": "Verify refusal/recovery without corruption",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.07",
+          "name": "Install variants and packaging compatibility",
+          "question": "Do supported package/runtime variants behave equivalently?",
+          "evidence": "Artifact identities and installed checks",
+          "verify": "Verify representative supported variants",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F25.08",
+          "name": "Input/output modality compatibility",
+          "question": "Do supported terminals, touch or hardware paths work?",
+          "evidence": "Actual modality/device job traces",
+          "verify": "Complete the job with each scoped modality",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F26",
+      "name": "Internationalization and localization",
+      "selection": "conditional",
+      "applicability": "Multiple locales/regions/languages or explicit localization requirements are supported.",
+      "prerequisites": "Supported locales, formats, language/region requirements and representative data.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported locale causes wrong interpretation, failed input or a materially excluded user task.",
+      "repairs": "Repair encoding, formatting, language access and regional assumptions.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F26.01",
+          "name": "Locale and number formatting",
+          "question": "Can users interpret and enter values correctly?",
+          "evidence": "Actual locale-specific numbers and parser outputs",
+          "verify": "Round-trip values without value changes",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.02",
+          "name": "Time zones and calendar behavior",
+          "question": "Do dates and deadlines preserve intended meaning?",
+          "evidence": "Zone/DST/boundary cases and actual timestamps",
+          "verify": "Verify transitions and displayed meaning",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.03",
+          "name": "Unicode and text handling",
+          "question": "Can valid names/content survive storage and search?",
+          "evidence": "Representative scripts, normalization and exports",
+          "verify": "Round-trip supported Unicode data",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.04",
+          "name": "Translation and terminology quality",
+          "question": "Do supported language labels communicate the right action?",
+          "evidence": "Actual translations and domain term context",
+          "verify": "Verify tasks with appropriate language evidence",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.05",
+          "name": "Layout and bidirectional text",
+          "question": "Does supported text direction/expansion remain usable?",
+          "evidence": "Rendered RTL and long-text states",
+          "verify": "Replay affected tasks and input order",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.06",
+          "name": "Regional units and conventions",
+          "question": "Do units, currency and addresses match supported regions?",
+          "evidence": "Actual region-specific values and documented units",
+          "verify": "Verify conversion, labels and validation",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.07",
+          "name": "Language fallback and missing content",
+          "question": "Can users proceed when localized content is absent?",
+          "evidence": "Fallback paths and missing-key states",
+          "verify": "Verify honest usable fallback",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F26.08",
+          "name": "Localization operations and updates",
+          "question": "Can changes reach all supported locales consistently?",
+          "evidence": "Translation inventory and release propagation",
+          "verify": "Check changed task content across scope",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F27",
+      "name": "Collaboration, administration and enterprise use",
+      "selection": "conditional",
+      "applicability": "Teams, tenants, administrative roles, enterprise identity or organizational policies exist.",
+      "prerequisites": "Actual team/organization features, supported roles and documented administrative needs.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A supported organizational workflow fails ownership, isolation, delegation or accountable administration.",
+      "repairs": "Repair shared workflows, role management and governance with preserved least privilege.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F27.01",
+          "name": "Role and permission model usability",
+          "question": "Can administrators grant exactly the required access?",
+          "evidence": "Role definitions and real admin task replay",
+          "verify": "Verify least-privilege allow/deny behavior",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.02",
+          "name": "Multi-user collaboration",
+          "question": "Can users coordinate shared work without silent loss?",
+          "evidence": "Concurrent edits, ownership and visibility behavior",
+          "verify": "Replay collaboration and conflict cases",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.03",
+          "name": "Tenant lifecycle and isolation",
+          "question": "Can organizations join, operate and leave safely?",
+          "evidence": "Tenant setup, boundaries and offboarding evidence",
+          "verify": "Verify lifecycle and cross-tenant denial",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.04",
+          "name": "Delegation and ownership transfer",
+          "question": "Can work continue when an owner leaves?",
+          "evidence": "Actual transfer and orphaned-resource rules",
+          "verify": "Transfer, revoke and continue work",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.05",
+          "name": "Auditability and accountability",
+          "question": "Can material administrative actions be reconstructed?",
+          "evidence": "Sanitized audit trail and action identities",
+          "verify": "Trace representative privileged actions",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.06",
+          "name": "Enterprise identity lifecycle",
+          "question": "Do supported SSO/provisioning/revocation paths work?",
+          "evidence": "Safe identity lifecycle traces and contracts",
+          "verify": "Verify enrollment, role updates and revocation",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.07",
+          "name": "Bulk and administrative efficiency",
+          "question": "Can legitimate large-scale administration avoid manual errors?",
+          "evidence": "Bulk workflows, validation and partial-failure behavior",
+          "verify": "Verify previews, errors, retries and rollback",
+          "approach": "inspection",
+          "selection": "conditional"
+        },
+        {
+          "id": "F27.08",
+          "name": "Governance and policy enforcement",
+          "question": "Do actual controls enforce documented organization policies?",
+          "evidence": "Current policy/configuration and real enforcement",
+          "verify": "Test explicit allowed and prohibited actions",
+          "approach": "inspection",
+          "selection": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "F28",
+      "name": "Domain risk, safety and applicable obligations",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Documented domain invariants, risk-bearing actions and current authoritative requirements where applicable.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "A real path violates a safety invariant or applicable required obligation, or exposes users to a material undisclosed consequence.",
+      "repairs": "Enforce controls in the actual path, fail closed on unknown critical inputs and verify recovery.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F28.01",
+          "name": "Hazard and consequence analysis",
+          "question": "Which actions can materially harm users or assets?",
+          "evidence": "Hazards, prerequisites and actual controls",
+          "verify": "Exercise safe representative hazard prevention",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F28.02",
+          "name": "Domain invariant verification",
+          "question": "Do actual decisions obey the domain's essential rules?",
+          "evidence": "Named invariants and meaningful checks",
+          "verify": "Repeat rule checks and boundary cases",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F28.03",
+          "name": "Fail-closed and unknown-state testing",
+          "question": "Do missing critical facts prevent unsafe action?",
+          "evidence": "Missing/stale/NaN/permission cases",
+          "verify": "Verify refusal and useful recovery",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F28.04",
+          "name": "Consequential-action preview and control",
+          "question": "Can users understand and control material effects?",
+          "evidence": "Actual preview, permissions and effect trace",
+          "verify": "Compare disclosed and executed outcomes",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F28.05",
+          "name": "Regulatory applicability review",
+          "question": "Which current obligations actually apply to this app/scope?",
+          "evidence": "Authoritative sources, jurisdiction and product facts",
+          "verify": "Verify applicable controls without certification claims",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F28.06",
+          "name": "Evidence and audit-readiness review",
+          "question": "Can material decisions/actions be substantiated later?",
+          "evidence": "Exact provenance, durable records and retention limits",
+          "verify": "Reconstruct representative decision and consequence",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F28.07",
+          "name": "Operational safety and kill paths",
+          "question": "Can owners halt harmful activity without losing accountability?",
+          "evidence": "Actual stop/control and durable state",
+          "verify": "Exercise authorized safe stop and recovery",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F28.08",
+          "name": "Domain adversarial scenario testing",
+          "question": "Can unusual but plausible conditions defeat domain controls?",
+          "evidence": "Safe domain-specific adversarial fixtures",
+          "verify": "Replay bounded scenarios and retained invariants",
+          "approach": "measurement",
+          "selection": "core"
+        }
+      ]
+    },
+    {
+      "id": "F29",
+      "name": "Measurement, experimentation and decision quality",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Existing outcome definitions, authorized telemetry/evidence and experiment authority only where explicitly supplied.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Decisions rely on materially wrong, misleading or untraceable metrics, or an established outcome cannot be assessed with needed evidence.",
+      "repairs": "Repair definitions, instrumentation or analysis; design experiments without launching unapproved collection.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F29.01",
+          "name": "Metric definition and denominator audit",
+          "question": "Do metrics actually measure the intended outcome?",
+          "evidence": "Event definitions, denominators and sample records",
+          "verify": "Recompute known cases and validate meaning",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F29.02",
+          "name": "Instrumentation accuracy testing",
+          "question": "Do recorded events match actual user behavior?",
+          "evidence": "Authorized event traces and replayed actions",
+          "verify": "Verify counts, ordering, deduplication and privacy",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F29.03",
+          "name": "Baseline and before-after analysis",
+          "question": "Is a claimed improvement based on comparable measurements?",
+          "evidence": "Actual baseline, changed environment and confounders",
+          "verify": "Repeat comparison and qualify causality",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F29.04",
+          "name": "Controlled experiment design",
+          "question": "Could an authorized experiment isolate the proposed effect?",
+          "evidence": "Hypothesis, randomization, guardrails and actual scope",
+          "verify": "Review design; launch only with explicit applicable authority",
+          "approach": "inspection",
+          "selection": "conditional",
+          "applicability": "An experiment is proposed or active in the commissioned scope. Reviewing its design does not authorize launching it."
+        },
+        {
+          "id": "F29.05",
+          "name": "Statistical uncertainty and validity",
+          "question": "Do sample limits support the strength of a claim?",
+          "evidence": "Actual sample, bias, intervals and analysis method",
+          "verify": "Recalculate and qualify unsupported conclusions",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F29.06",
+          "name": "Leading and lagging indicators",
+          "question": "Do proxies remain connected to meaningful outcomes?",
+          "evidence": "Documented metric chain and real outcome evidence",
+          "verify": "Check proxy changes against retained guardrails",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F29.07",
+          "name": "Decision and learning traceability",
+          "question": "Can a feature decision be tied to evidence and an outcome?",
+          "evidence": "Decision record, alternatives and acceptance results",
+          "verify": "Trace the decision without reconstructed certainty",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F29.08",
+          "name": "Controlled experiment execution and stopping",
+          "question": "Can an explicitly authorized trial estimate effects and stop safely?",
+          "evidence": "Authorized trial results, randomization, guardrails and prespecified stopping protocol",
+          "verify": "Analyze the complete trial results and verify valid estimates, safe stopping and complete failure reporting",
+          "approach": "experiment",
+          "selection": "experiment"
+        }
+      ]
+    },
+    {
+      "id": "F30",
+      "name": "Sustainability and long-term product viability",
+      "selection": "core",
+      "applicability": "All scoped applications",
+      "prerequisites": "Actual operating footprint, dependency lifecycle, portability needs and continuity constraints.",
+      "inspect": "For each method, answer its question across every applicable frozen coverage cell. Inspect the named evidence, compare observed behavior to documented needs or requirements, and record a locatable discrepancy and its consequence.",
+      "evidence": "Use the method-specific evidence below. Record provenance, date, sample/population, environment and limitations. Missing evidence is a gap; expert inference is not a participant result.",
+      "medium_trigger": "Demonstrated waste or a concrete continuity dependency materially threatens sustained service or user control.",
+      "repairs": "Reduce avoidable work/resources, preserve portability and document/test continuity.",
+      "verify": "Repeat the method on the changed revision and test its method-specific acceptance focus. Use documented targets or a recorded baseline; do not invent thresholds or claim causation from a before/after observation.",
+      "methods": [
+        {
+          "id": "F30.01",
+          "name": "Resource-waste and idle-work review",
+          "question": "What consumes resources without useful outcomes?",
+          "evidence": "Actual idle workload and task/resource traces",
+          "verify": "Measure removed waste with useful work retained",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F30.02",
+          "name": "Storage growth and lifecycle efficiency",
+          "question": "Can avoidable data growth undermine cost or recovery?",
+          "evidence": "Observed growth, retention and recovery needs",
+          "verify": "Verify smaller lifecycle footprint and retained obligations",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F30.03",
+          "name": "Vendor and platform portability",
+          "question": "Can critical work continue after a foreseeable vendor change?",
+          "evidence": "Data/interfaces, exit terms and existing fallback",
+          "verify": "Exercise a bounded portability path",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F30.04",
+          "name": "Maintenance and obsolescence risk",
+          "question": "Which product dependency has a concrete continuity gap?",
+          "evidence": "Actual support status and reachable usage",
+          "verify": "Verify maintained replacement or explicit mitigation",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F30.05",
+          "name": "Energy and carbon assessment",
+          "question": "What measured resource demand can be reduced responsibly?",
+          "evidence": "Actual energy/resource data and qualified conversion factors",
+          "verify": "Remeasure; do not invent carbon savings",
+          "approach": "measurement",
+          "selection": "core"
+        },
+        {
+          "id": "F30.06",
+          "name": "User independence and data exit",
+          "question": "Can users retain usable work outside the product?",
+          "evidence": "Actual exports, documented formats and dependencies",
+          "verify": "Read exported work independently",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F30.07",
+          "name": "Operator succession and continuity",
+          "question": "Can another authorized operator sustain the service?",
+          "evidence": "Working runbooks, ownership and access procedures",
+          "verify": "Perform a scoped handoff without exposing credentials",
+          "approach": "inspection",
+          "selection": "core"
+        },
+        {
+          "id": "F30.08",
+          "name": "Long-term scenario resilience",
+          "question": "What plausible cost, demand or platform change breaks viability?",
+          "evidence": "Explicit assumptions, evidence and sensitivity scenarios",
+          "verify": "Verify mitigations; keep scenarios separate from forecasts",
+          "approach": "inspection",
+          "selection": "core"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "skaas-hermes",
+  "version": "0.1.0",
+  "description": "Skills, a plugin with hooks and the MCP server entries of SKaaS for Hermes Agent: versioned skills on demand, project memory and work tracking, plus the deep optimizer, llms and research skill families.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/mithudso/skaas-public-hermes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mithudso/skaas-public-hermes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mithudso/skaas-public-hermes/issues"
+  },
+  "keywords": [
+    "hermes",
+    "hermes-agent",
+    "hermes-plugin",
+    "skills",
+    "mcp",
+    "skaas"
+  ],
+  "engines": {
+    "node": ">=24.16.0 <25 || >=26.1.0"
+  },
+  "scripts": {
+    "check": "npm run lint && npm test && npm run test:python && npm run screen && npm run style",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:python": "node scripts/python-tests.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
+    "screen": "node scripts/screen.mjs",
+    "release:screen": "node scripts/screen.mjs --require-lists --history",
+    "style": "npx --yes @biomejs/biome@2.6.8 check .",
+    "format": "npx --yes @biomejs/biome@2.6.8 check --write ."
+  }
+}

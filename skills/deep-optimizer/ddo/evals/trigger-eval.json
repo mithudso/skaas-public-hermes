@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Please critique and polish docs/runbooks/failover.md, apply every medium or higher fix in place, and keep going until nothing is left.",
+    "should_trigger": true
+  },
+  {
+    "query": "tighten up this RFC draft at rfcs/0042-queue-retry.md and fix whatever is weak, edit the file directly",
+    "should_trigger": true
+  },
+  {
+    "query": "run a multi-pass review on my weekly update at notes/weekly-2026-11-24.md and loop until it converges",
+    "should_trigger": true
+  },
+  {
+    "query": "strip the AI-sounding phrasing from this KB article, voice only, don't touch the facts: kb/cache-eviction.md",
+    "should_trigger": true
+  },
+  {
+    "query": "quick sanity check of scratch/notes.md for blocking problems only, one pass, then stop",
+    "should_trigger": true
+  },
+  {
+    "query": "annotate my case analysis with review comments but do not change the original file",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you harden this onboarding training doc? Terminology is inconsistent and the steps skip prerequisites.",
+    "should_trigger": true
+  },
+  {
+    "query": "review-only pass on postmortem.md, write a findings report beside it, no edits to the doc",
+    "should_trigger": true
+  },
+  {
+    "query": "clean up and optimize this runbook: \"Step 1. The operator should utilize the console to leverage the restart...\"",
+    "should_trigger": true
+  },
+  {
+    "query": "polish docs/handbook/oncall.md, explain each edit as you go",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite this system prompt for my support agent so it follows instructions better and cites tools correctly.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build an eval suite with trigger and functional cases for my release-notes skill.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review src/server/auth.ts for bugs and refactor the token refresh logic.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a short, friendly email to a customer apologizing for yesterday's delayed ticket response.",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a 10-slide deck for the Q4 planning meeting from these bullet points.",
+    "should_trigger": false
+  },
+  {
+    "query": "List the ten most important problems in this runbook as a one-off critique. Don't edit it or launch a document optimization loop.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a new failover runbook from these bullet points and hand me a first draft.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert the existing incident Markdown to plain text. Preserve all wording and headings.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize the response schema and examples in this tool-call instruction template.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph from Spanish to English.",
+    "should_trigger": false
+  }
+]

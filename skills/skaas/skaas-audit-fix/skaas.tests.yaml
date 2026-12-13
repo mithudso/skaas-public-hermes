@@ -1,0 +1,35 @@
+# Routing tests of skaas-audit-fix. The suite runs against all five product skills, so the cases
+# that belong to another skill are checked against it. From the repository root:
+#   skaas test skills --file skills/skaas-audit-fix/skaas.tests.yaml
+
+# Cases for this skill.
+- query: "read the skaas audit report and fix each finding"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "publish was blocked because the audit reports a high finding"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "what does the SEC rule family mean and how do I fix it"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "fix PRV and PRT audit findings in my skill"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "publish refused: SEC-011 found in my skill"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "why did the scan flag my skill and how do I clear it"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+
+# Cases that belong to one of the other four skills.
+- query: "write the description of a new skill from scratch"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "search for a skill and install it with the skaas CLI"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "upgrade the self-hosted server and verify it"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "add a member and set the policy that blocks a publish"
+  expect: { skill: skaas-admin, top_k: 1 }
+
+# Cases that no skill should answer: greetings and requests from other fields.
+- query: "good evening"
+  expect: { none: true }
+- query: "suggest a name for my cat"
+  expect: { none: true }
+- query: "explain the audit of our company's finances"
+  expect: { none: true }

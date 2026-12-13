@@ -1,0 +1,2 @@
+# One line ending everywhere: the lint and the screen read text by line.
+* text=auto eol=lf

@@ -1,0 +1,5 @@
+# Merge this into ~/.hermes/config.yaml to read the public SKaaS skills only, with no account.
+mcp_servers:
+  skaas-public:
+    command: skaas
+    args: [mcp-bridge, --public]

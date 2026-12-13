@@ -1,0 +1,82 @@
+[
+ {
+  "query": "ok so we have like 6 database docsets mirrored on disk (mongo, postgres via prisma, drizzle, nile\u2026). can you pull out everything they say about indexing into one file i can paste into a prompt? types of indexes, planner stuff, covered queries, when indexes hurt",
+  "should_trigger": true
+ },
+ {
+  "query": "I scanned my old Guyton physiology textbook to markdown (~/books/guyton.md). Build me a compact study reference on the heart only \u2014 chambers, valves, conduction, cardiac cycle, failure modes \u2014 with page/heading anchors so I can go back to the source.",
+  "should_trigger": true
+ },
+ {
+  "query": "/llms-txt-tooling llms-concept-abstractor \"connection pooling\" --estate --rounds 3",
+  "should_trigger": true
+ },
+ {
+  "query": "what do docs.claude.com, platform.openai.com and openrouter.ai all say about prompt caching? i want a single cross-vendor cheatsheet with the vocabulary (cache_control, TTL, breakpoints, cache hits) and every line pointing back to the page it came from",
+  "should_trigger": true
+ },
+ {
+  "query": "abstract 'rate limiting' out of the cloudflare and github docsets we mirrored \u2014 synonyms, related knobs, error codes, the lot \u2014 into a small reference file, don't index it",
+  "should_trigger": true
+ },
+ {
+  "query": "take the developers.cloudflare.com export and give me a concept-axis view of 'Durable Objects': definition, parts (alarms, storage, websockets), how-tos, limits, gotchas, plus what it's contrasted with (KV, D1). smaller than the docset please",
+  "should_trigger": true
+ },
+ {
+  "query": "i need a catalogue of everything the langchain docs say about 'retrievers' incl. sub-types and neighbouring concepts like vector stores and rerankers, grouped by definition / config / examples / problems",
+  "should_trigger": true
+ },
+ {
+  "query": "collect all the material on 'webhooks' across the paypal, github and monday docsets into one llms-style reference with a vocabulary section and source anchors",
+  "should_trigger": true
+ },
+ {
+  "query": "There's a 300-page PDF of our internal runbooks in ~/Downloads/runbooks.pdf. Extract just the parts about 'failover' (and its cousins: switchover, promotion, replica lag) into a short reference I can hand to on-call.",
+  "should_trigger": true
+ },
+ {
+  "query": "build me a concept pack for 'sharding' from the mongodb export and whatever else we have mirrored covers it, with related and opposite concepts (replication, partitioning, shard key) and a question bank check",
+  "should_trigger": true
+ },
+ {
+  "query": "distill this page into a list of every fact and actionable it contains: https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+  "should_trigger": false
+ },
+ {
+  "query": "research 'prompt caching across LLM providers' on the web and turn it into an installed skill",
+  "should_trigger": false
+ },
+ {
+  "query": "what concepts am I missing around 'database indexing' \u2014 map the concept family and tell me which sub-topics I have no skill for",
+  "should_trigger": false
+ },
+ {
+  "query": "run /llms-txt-tooling llms-deep-optimizer on <mirror-dir>/docs.claude.com.llms \u2014 the index descriptions look off and a couple of links are dead",
+  "should_trigger": false
+ },
+ {
+  "query": "write a 600-word explainer on how B-tree indexes work for our engineering blog",
+  "should_trigger": false
+ },
+ {
+  "query": "mirror https://docs.pinecone.io as a text file so it can be indexed",
+  "should_trigger": false
+ },
+ {
+  "query": "summarize the three docsets' prompt caching pages in a paragraph each",
+  "should_trigger": false
+ },
+ {
+  "query": "why is my compound index not being used for this query? db.orders.find({status:'A', date:{$gt:\u2026}}).sort({date:-1}) \u2014 explain shows COLLSCAN",
+  "should_trigger": false
+ },
+ {
+  "query": "add a `/c/<slug>/` route to our docs server so concept packs get served like topical files",
+  "should_trigger": false
+ },
+ {
+  "query": "organize these messy notes on cardiology I dumped in ~/notes/cardio-dump.md into something coherent",
+  "should_trigger": false
+ }
+]

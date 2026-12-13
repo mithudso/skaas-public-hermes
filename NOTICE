@@ -1,0 +1,10 @@
+SKaaS for Hermes
+Copyright 2026 the SKaaS authors
+
+This repository is licensed under the Apache License, Version 2.0. See LICENSE.
+
+One part has another licence. The skills under skills/deep-optimizer/ and skills/llms/ that
+carry their own LICENSE file are licensed under the MIT License, Copyright (c) 2026
+LLMS-Explorer Contributors. They come from the LLMS-Explorer project
+(https://github.com/mithudso/llms-explorer) and were adapted for Hermes Agent. Each of them keeps
+its LICENSE file, and that file applies to the files of that skill.

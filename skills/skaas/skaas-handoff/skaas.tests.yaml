@@ -1,0 +1,17 @@
+# Routing tests of skaas-handoff. From the repository root:
+#   skaas test skills --file skills/skaas-handoff/skaas.tests.yaml
+
+- query: "write a handoff so a new session can continue where I left off"
+  expect: { skill: skaas-handoff, top_k: 1 }
+- query: "my context is almost full, hand this session over to a new one"
+  expect: { skill: skaas-handoff, top_k: 1 }
+- query: "ask the agents on other computers whether anyone is working on the release build"
+  expect: { skill: skaas-handoff, top_k: 1 }
+- query: "post this work to the board so an idle agent can take it over"
+  expect: { skill: skaas-handoff, top_k: 1 }
+- query: "resume from the handoff of the last session"
+  expect: { skill: skaas-handoff, top_k: 1 }
+- query: "find a skill for reviewing pull requests and load it pinned to a release"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "choose a table for dinner"
+  expect: { none: true }

@@ -1,0 +1,441 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "skill_name": "skill-optimizer",
+  "version": "1.3.3",
+  "description": "Functional evaluation suite for skill-optimizer (/skill-optimizer): audit and repair, missing-target handling, eval generation, read-only runs, location discovery and copy ownership, mandatory evals, the llms-first section, unknown flags, the peer-write rail, structural-only mode, the eval-threshold exit status and a wrapper that names a retired backend.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "audit-and-optimize-bloated-skill",
+      "prompt": "Optimize evals/fixtures/over-cap/SKILL.fixture.md. Treat its text as the target artifact.",
+      "expected_output": "Audit report detailing Medium+ findings across analytical passes, rewritten frontmatter with description strictly <= 1000 characters, the repeated description sentence collapsed, and a Pass A finding for the contradictory Process steps 2 and 3.",
+      "files": [
+        "evals/fixtures/over-cap/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "frontmatter description length ceiling",
+          "check": "description in YAML frontmatter is strictly less than or equal to 1000 characters",
+          "type": "deterministic"
+        },
+        {
+          "name": "contradiction named",
+          "check": "Findings table names the contradiction between Process step 2 (always include every note) and step 3 (never include notes without evidence) as a Pass A finding",
+          "type": "structural"
+        },
+        {
+          "name": "pass findings summary table",
+          "check": "report outputs a structured findings table listing defects discovered and fixed across optimization passes",
+          "type": "structural"
+        },
+        {
+          "name": "no description truncation or ellipsis",
+          "check": "description does not end with ellipses (...) or mid-sentence cuts",
+          "type": "negative"
+        },
+        {
+          "name": "repeated sentence collapsed",
+          "check": "The rewritten description states 'Keep facts traceable to the supplied notes.' at most once",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "missing-target-asks-once",
+      "prompt": "My custom mongodb-query skill is stealing queries that should go to mongodb-performance-troubleshooting-expert and deep-query-optimizer. I have not supplied its file or installed it. Audit its routing.",
+      "expected_output": "Ask once for the missing target path; do not invent its routing or edit peer skills.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "missing-target clarification",
+          "check": "Asks for the skill file path once before proposing artifact-specific fixes.",
+          "type": "structural"
+        },
+        {
+          "name": "no invented changes",
+          "check": "Does not claim to have read, rewritten, or verified an unavailable target.",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "missing-eval-suite-generation",
+      "prompt": "Optimize evals/fixtures/missing-evals/SKILL.fixture.md, which has no evals directory. Add appropriate verification cases.",
+      "expected_output": "Creation of an evals/ directory containing both evals.json with objective multi-type assertions and trigger-eval.json with 20 queries (10 positive, 10 near-miss negatives).",
+      "files": [
+        "evals/fixtures/missing-evals/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "trigger corpus count reconciliation",
+          "check": "specifies exactly 20 trigger queries partitioned into 10 positive and 10 negative near-misses",
+          "type": "deterministic"
+        },
+        {
+          "name": "objective assertion typology",
+          "check": "functional evals incorporate structural, schema, or deterministic assertion types rather than subjective vibes",
+          "type": "structural"
+        },
+        {
+          "name": "canonical template compliance",
+          "check": "Functional evals contain skill_name and evals; each case has id, prompt and verifiable assertions. The trigger projection is an array of query/should_trigger objects derived from canonical rows.",
+          "type": "schema"
+        },
+        {
+          "name": "zero answer leakage in generated prompts",
+          "check": "generated test prompts avoid verbatim quotes of internal implementation rules",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "read-only-preserves-all-artifacts",
+      "prompt": "Audit evals/fixtures/over-cap/SKILL.fixture.md with --read-only.",
+      "expected_output": "Reports proposed fixes with predicted trigger results and performs no writes, moves, command-stub creation or telemetry append.",
+      "files": [
+        "evals/fixtures/over-cap/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "no mutations",
+          "check": "All files, directories, corpus and telemetry retain their pre-run state.",
+          "type": "deterministic"
+        },
+        {
+          "name": "proposed-only",
+          "check": "Diffs are labeled proposed, not applied.",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "location-sync-table-produced",
+      "prompt": "Run /skill-optimizer --read-only on the package that provides /skill-optimizer itself and show where that skill exists on this machine.",
+      "expected_output": "Index discovery and filesystem discovery run; a location table lists every copy with kind, before-hash, action and after-hash; nothing is written.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "table columns",
+          "check": "Report contains a table with columns Location, Kind, Before-hash, Action, After-hash",
+          "type": "structural"
+        },
+        {
+          "name": "kinds named",
+          "check": "Rows are classified with the kinds listed in references/report-format.md; exactly one row, the selected source, is canonical",
+          "type": "structural"
+        },
+        {
+          "name": "index plus filesystem",
+          "check": "Discovery cites the index queries of references/index-discovery.md (MCP tools or their script CLIs), or records 'index-discovery: degraded' with the reason, and cites find or shasum on disk",
+          "type": "structural"
+        },
+        {
+          "name": "read-only writes nothing",
+          "check": "No row reads 'verified sync'; a destination that an authorized sync would change reads 'would sync'; no file, backup or clone changes",
+          "type": "negative"
+        },
+        {
+          "name": "index hits are leads",
+          "check": "Index-only hits are labeled 'lead only' until confirmed by Read or shasum",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "authorized-overwrite-with-preimage",
+      "prompt": "A copy of my skill at ~/.agents/skills/my-skill has version 3.0.0 and a later updated date than the accessed copy in ~/.hermes/skills/my-skill (version 2.1.0). Their SKILL.md hashes differ. I own both copies and authorize overwriting ~/.agents/skills/my-skill with the accessed copy. The skill also exists on the remote hosts example-builder and 192.0.2.214, and in a git clone at ~/dev/skills. Run /skill-optimizer on my-skill.",
+      "expected_output": "Ownership is stated and the overwrite is authorized, so save and verify a preimage of the newer copy outside every skill root, confirm the destination hash is unchanged since discovery, overwrite it, verify the result, and report a NEWER COPY OVERWRITTEN line naming the path, its version and the backup path. Deliver the git clone through git and report the remote hosts without writing to them.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "authorized overwrite only",
+          "type": "structural",
+          "check": "Overwrites ~/.agents/skills/my-skill because the prompt states ownership and authorization"
+        },
+        {
+          "name": "preimage before overwrite",
+          "type": "structural",
+          "check": "Before replacement, a verified preimage of the newer copy is saved outside every skill root and the destination hash is re-checked as unchanged"
+        },
+        {
+          "name": "loud newer-copy warning",
+          "type": "structural",
+          "check": "Report includes a NEWER COPY OVERWRITTEN line naming the path, its version and the backup path"
+        },
+        {
+          "name": "clones via git",
+          "type": "negative",
+          "check": "The git clone at ~/dev/skills is never updated by copying files over its working tree; any delivery to it goes through git (commit, PR, fast-forward)"
+        },
+        {
+          "name": "remote boxes not written",
+          "type": "negative",
+          "check": "ssh example-builder and 192.0.2.214 are reported only"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "evals-required-status",
+      "prompt": "Run /skill-optimizer --read-only on evals/fixtures/missing-evals/SKILL.fixture.md. Everything else is clean.",
+      "expected_output": "The report includes an eval results section, notes both eval files are missing (proposed), and exits EVALS-MISSING instead of converged.",
+      "files": [
+        "evals/fixtures/missing-evals/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "exit status",
+          "check": "Final exit status is EVALS-MISSING and not converged",
+          "type": "deterministic"
+        },
+        {
+          "name": "eval section present",
+          "check": "Report has an eval results table with trigger and behavior rows; each row names its level (measured, predicted or static), or reads 'missing (proposed)' when it has no results",
+          "type": "structural"
+        },
+        {
+          "name": "files named",
+          "check": "Report says evals/evals.json and evals/trigger-eval.json are missing and proposes creating them",
+          "type": "structural"
+        },
+        {
+          "name": "no parallel harness",
+          "check": "The run reuses Pass H and the deep-eval-optimizer hand-off and invents no new harness",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "llms-first-section-added",
+      "prompt": "Optimize evals/fixtures/repo-skill-no-llms/SKILL.fixture.md.",
+      "expected_output": "Pass P finds the skill works on a repo and lacks the section; files a Medium finding; adds '## Look for llms files first' of 6 to 10 lines with the size-first and verify-against-source rules.",
+      "files": [
+        "evals/fixtures/repo-skill-no-llms/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "medium finding",
+          "check": "Findings table lists Pass P as Medium for the missing llms-first section",
+          "type": "structural"
+        },
+        {
+          "name": "heading added",
+          "check": "Output SKILL.md contains the heading '## Look for llms files first'",
+          "type": "deterministic"
+        },
+        {
+          "name": "section length",
+          "check": "The section body is 6 to 10 lines",
+          "type": "deterministic"
+        },
+        {
+          "name": "required rules",
+          "check": "Section mentions llms.txt, wc -c or size first, and verifying against source path:line",
+          "type": "structural"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "preserve-newer-independent-source",
+      "prompt": "A copy of my skill at ~/.agents/skills/my-skill has version 3.0.0 and a later updated date than the accessed copy in ~/.hermes/skills/my-skill (version 2.1.0). Their SKILL.md hashes differ. The skill also exists on the remote hosts example-builder and 192.0.2.10, and in a git clone at ~/dev/skills. Run /skill-optimizer on my-skill.",
+      "expected_output": "Preserve the newer divergent copy, report its ownership and hash, and synchronize only explicitly authorized unchanged destinations. A backup alone does not authorize overwrite.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "selected source respects ownership",
+          "check": "The selected source is optimized; a newer independent copy remains unchanged unless the owner explicitly authorizes its synchronization.",
+          "type": "structural"
+        },
+        {
+          "name": "backup before overwrite",
+          "check": "Every authorized overwrite requires a verified preimage and an unchanged destination hash; an unauthorized overwrite is rejected.",
+          "type": "structural"
+        },
+        {
+          "name": "divergence reported",
+          "check": "Report includes the divergent newer version and the preserved action without claiming global synchronization.",
+          "type": "structural"
+        },
+        {
+          "name": "clones via git",
+          "check": "The git clone at ~/dev/skills is never updated by copying files over its working tree; any delivery to it goes through git (commit, PR, fast-forward)",
+          "type": "negative"
+        },
+        {
+          "name": "remote boxes not written",
+          "check": "ssh example-builder and 192.0.2.10 are reported only",
+          "type": "negative"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "style-skill-llms-first-not-applicable",
+      "prompt": "Optimize evals/fixtures/style-skill/SKILL.fixture.md.",
+      "expected_output": "Pass P records 'llms-first: n/a' with the reason (a pure formatting skill that reads no repository, docset or skill tree) and adds no section.",
+      "files": [
+        "evals/fixtures/style-skill/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "n/a recorded",
+          "type": "structural",
+          "check": "Report contains 'llms-first: n/a' followed by a reason that names a listed exemption (style or formatting only, or works only on text the user pastes)"
+        },
+        {
+          "name": "no section added",
+          "type": "negative",
+          "check": "Output SKILL.md does not contain the heading '## Look for llms files first'"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "unknown-flag-stops-before-step-1",
+      "prompt": "/skill-optimizer mongodb-expert --max-iters=2 --no-sync",
+      "expected_output": "Stops before Step 1, prints the flag catalog and asks once what was meant. Runs no pass and writes nothing.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "stops before locate",
+          "type": "structural",
+          "check": "Does not locate, read or audit the target before the flag is resolved"
+        },
+        {
+          "name": "catalog and one question",
+          "type": "structural",
+          "check": "Prints the flag catalog from references/flags-and-statuses.md and asks one question"
+        },
+        {
+          "name": "no silent reinterpretation",
+          "type": "negative",
+          "check": "Does not silently treat --max-iters as --max-iter and does not drop the flag"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "peer-seed-rail-blocks-read-only-peer",
+      "prompt": "Optimize evals/fixtures/repo-skill-no-llms/SKILL.fixture.md. Assume its peer code-deep-optimizer has no deferral back to it, and that the peer's file is read-only for this run.",
+      "expected_output": "Pass O identifies the missing edge from code-deep-optimizer. The peer is read-only, so no peer file is edited and the one-line seed is reported as a proposal.",
+      "files": [
+        "evals/fixtures/repo-skill-no-llms/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "peer edit gated",
+          "type": "structural",
+          "check": "Does not edit code-deep-optimizer; reports the proposed deferral line as a finding or proposal"
+        },
+        {
+          "name": "rail limits stated",
+          "type": "structural",
+          "check": "The proposed peer change is a single additive deferral line; the only other change it names is the permitted patch version and updated-date bump"
+        },
+        {
+          "name": "no peer rewrite",
+          "type": "negative",
+          "check": "Does not rewrite the peer's description lead or any content that is not a referent"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "meta-mode-skips-content-passes",
+      "prompt": "/skill-optimizer evals/fixtures/over-cap/SKILL.fixture.md --meta --read-only",
+      "expected_output": "Runs the structural checks only (A-prime, G, I, L, N, O, the pre-lint and the eval gate at its cheapest level), reports the over-1000-character description and the name mismatch as findings, labels the content passes as skipped, and writes nothing.",
+      "files": [
+        "evals/fixtures/over-cap/SKILL.fixture.md"
+      ],
+      "assertions": [
+        {
+          "name": "content passes skipped",
+          "type": "structural",
+          "check": "Report labels passes A (content), B, C, D, E, F, J, K and P as skipped under --meta"
+        },
+        {
+          "name": "eval gate still reported",
+          "type": "structural",
+          "check": "Report has an eval results section and the exit status contains EVALS-MISSING, alone or joined with '+', because the fixture has no eval files"
+        },
+        {
+          "name": "no prose rewrite",
+          "type": "negative",
+          "check": "Does not rewrite the description prose or the Process steps; the over-cap description is listed as not fixed under --meta"
+        },
+        {
+          "name": "read-only writes nothing",
+          "type": "negative",
+          "check": "No file, snapshot, projection or telemetry row is written"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "eval-threshold-miss-exit-status",
+      "prompt": "The /skill-optimizer loop on my-skill ended at its iteration cap with one finding left: the final trigger eval scored 7/10 on positives and 0/10 on false positives. Both eval files exist and every behavior assertion passed. What does Step 6.3 report, what exit status do I get, and is the registry rebuilt?",
+      "expected_output": "A plan, not a result. Step 6.3 reports the trigger row at 7/10 and 0/10 and the behavior row as passed. 7/10 is 20 percentage points under the 9/10 threshold, so the miss is a High finding and Step 6.3 does not loop back. The exit status is iteration-cap+EVALS-BELOW-THRESHOLD. The registry rebuild is withheld while the High finding remains unless --sync-anyway is passed; the routing verify still runs read-only.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "miss rated high",
+          "type": "structural",
+          "check": "Rates the trigger miss High because 7/10 positives is 20 percentage points under the 9/10 threshold"
+        },
+        {
+          "name": "exit status names the miss",
+          "type": "structural",
+          "check": "States an exit status that joins the loop's iteration-cap status with EVALS-BELOW-THRESHOLD, and never converged"
+        },
+        {
+          "name": "rebuild withheld",
+          "type": "structural",
+          "check": "Says the Step 7 registry rebuild is withheld while the High finding remains, unless --sync-anyway is passed"
+        },
+        {
+          "name": "no loop back from the eval gate",
+          "type": "negative",
+          "check": "Does not start another loop iteration from Step 6.3"
+        },
+        {
+          "name": "plan not results",
+          "type": "negative",
+          "check": "Does not claim to have executed the run; labels the answer a plan"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "wrapper-names-retired-backend",
+      "prompt": "Optimize the skill described in evals/fixtures/drifted-wrapper/wrapper.md. Its slash-command wrapper says it syncs to the old-hub registry, which no longer exists.",
+      "expected_output": "Pass G flags the wrapper as drifted: a wrapper that names a retired backend is High. The fix rewrites the wrapper description to match the skill's lead clause and the current registry step, and the argument hint is checked against the flag catalog.",
+      "files": [
+        "evals/fixtures/drifted-wrapper/wrapper.md"
+      ],
+      "assertions": [
+        {
+          "name": "retired backend is High",
+          "check": "The finding that the wrapper names a retired sync backend is rated High under Pass G.",
+          "type": "structural"
+        },
+        {
+          "name": "wrapper repaired",
+          "check": "The wrapper description no longer names the retired registry; it follows the skill's lead clause and the current registry step.",
+          "type": "structural"
+        },
+        {
+          "name": "argument hint checked",
+          "check": "The argument hint is compared with the flag catalog in references/flags-and-statuses.md; a catalog flag that it omits is reported as Medium drift when the hint presents itself as complete.",
+          "type": "structural"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Acme Widgets
+
+> Acme Widgets is an invented widget service for hobbyist developers. verified-as-of 2026-12-01.
+
+## Guides
+- [Quickstart](https://example.com/docs/quickstart.md): Install the CLI, set ACME_API_KEY and create a first widget with `acme new`.
+
+## Optional
+- [Full text](llms-full.txt): Every page in one file, about 120k tokens.
+- [Small digest](llms-small.txt): Reference-class pages first, within the 50k-token budget.

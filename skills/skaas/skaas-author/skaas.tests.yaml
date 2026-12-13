@@ -1,0 +1,39 @@
+# Routing tests of skaas-author. The suite runs against all five product skills, so the cases
+# that belong to another skill are checked against it. From the repository root:
+#   skaas test skills --file skills/skaas-author/skaas.tests.yaml
+
+# Cases for this skill.
+- query: "write a description for my new skill so that it routes well"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "add TRIGGER and SKIP clauses to the description of a skill"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "write routing tests with positive and negative cases for a skill"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "my skill keeps getting ignored by the agent, help me improve it"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "how do I make my skill trigger on the right requests"
+  expect: { skill: skaas-author, top_k: 1 }
+
+# Cases that belong to one of the other four skills.
+- query: "find and load a skill pinned to a release hash"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "skaas audit prints findings that I need to fix"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "rotate the passwords of a self-hosted deployment"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "change repository policy and read billing usage"
+  expect: { skill: skaas-admin, top_k: 1 }
+
+# Cases that no skill should answer: greetings and requests from other fields.
+- query: "hello there"
+  expect: { none: true }
+- query: "book a table for two on Friday evening"
+  expect: { none: true }
+- query: "find my car keys"
+  expect: { none: true }
+
+# Cases for naming, and a request about ordinary code that must not select it.
+- query: "how should I name my skill"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "write a unit test for my function"
+  expect: { none: true }

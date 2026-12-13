@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Critique the visual hierarchy in this event poster.",
+    "should_trigger": true
+  },
+  {
+    "query": "Use /design-deep-optimizer to optimize this brand identity mockup.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the composition and legibility of this editable banner.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our brochure's price is unreadable against white. Diagnose and prescribe a fix.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit the supplied hero mockup for typography and visual balance.",
+    "should_trigger": true
+  },
+  {
+    "query": "Give the visual pass on this presentation graphic, with element-specific recommendations.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the hierarchy and spacing on our product packaging artwork.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the design critique against the logo and its variants.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which elements weaken the brand message on this poster? Audit the design.",
+    "should_trigger": true
+  },
+  {
+    "query": "Iterate on the editable artwork until the confirmed legibility defects are fixed.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix our checkout's keyboard and error-recovery flows end to end.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what WCAG AA means generally.",
+    "should_trigger": false
+  },
+  {
+    "query": "Generate a completely new logo from scratch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Give an aesthetic critique of a landscape photograph.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize the prompts that generate product imagery.",
+    "should_trigger": false
+  },
+  {
+    "query": "Repair the backend endpoint serving our brand assets.",
+    "should_trigger": false
+  },
+  {
+    "query": "Calculate the file checksum for our logo.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit the organic-search traffic to the brand homepage.",
+    "should_trigger": false
+  },
+  {
+    "query": "Edit the prose in our brand handbook for style.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a new application UI starting from a wireframe.",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Run the deep application optimizer on this product.",
+    "should_trigger": true
+  },
+  {
+    "query": "Improve the whole application until no Medium findings remain.",
+    "should_trigger": true
+  },
+  {
+    "query": "What should this app add, remove or streamline? Implement the justified changes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit the full customer journey, operating process and feature gaps, then repair them.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our app is technically clean but users still cannot finish their work. Optimize the complete product.",
+    "should_trigger": true
+  },
+  {
+    "query": "Do a read-only evaluation of this whole app as a product and tell me what you would change. Edit nothing.",
+    "should_trigger": true
+  },
+  {
+    "query": "Simplify this application's capabilities and automate the demonstrated operating toil.",
+    "should_trigger": true
+  },
+  {
+    "query": "Assess product value, usability, reliability and cost together and fix Medium-or-higher issues.",
+    "should_trigger": true
+  },
+  {
+    "query": "Resume the whole-application optimization from its saved coverage and unresolved findings.",
+    "should_trigger": true
+  },
+  {
+    "query": "Make this app substantially better as a product with an evidence-backed convergence loop.",
+    "should_trigger": true
+  },
+  {
+    "query": "Refactor this Python function without changing its behavior.",
+    "should_trigger": false
+  },
+  {
+    "query": "Run the repository bootstrapper and fix missing contribution docs.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit the spacing and color contrast on this one screen.",
+    "should_trigger": false
+  },
+  {
+    "query": "Run the deep prompt optimizer on this instruction.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize the SKILL.md frontmatter and trigger accuracy.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tune this SQL query and show its execution plan.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what application evaluation means.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix a typo in this button label.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize this one shell command so it runs faster and still prints the same count.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I measure this API's latency?",
+    "should_trigger": false
+  }
+]

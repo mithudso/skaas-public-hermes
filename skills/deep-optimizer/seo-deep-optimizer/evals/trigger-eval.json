@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Run the deep SEO optimizer on this website.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix our organic search issues in source, one audit pass at a time.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit and repair the whole site's technical and content SEO.",
+    "should_trigger": true
+  },
+  {
+    "query": "Do a read-only organic search audit of this whole site and change nothing.",
+    "should_trigger": true
+  },
+  {
+    "query": "Evaluate this site's discovery, crawlability, indexability, search content and organic measurement and fix Medium+ issues.",
+    "should_trigger": true
+  },
+  {
+    "query": "Use the full SEO optimizer after our migration to identify and fix recurring regressions.",
+    "should_trigger": true
+  },
+  {
+    "query": "Resume the SEO optimizer from its ledger and get a current clean sweep.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix our organic visibility across every eligible site template.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the deep organic search audit and update our templates, sitemaps and canonical configuration where needed.",
+    "should_trigger": true
+  },
+  {
+    "query": "Evaluate and improve SEO for this multilingual ecommerce site until the Medium findings are addressed.",
+    "should_trigger": true
+  },
+  {
+    "query": "What does a canonical link mean?",
+    "should_trigger": false
+  },
+  {
+    "query": "Why did clicks drop last week in this Search Console property? Give me a read-only diagnosis.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tune this paid search PPC campaign.",
+    "should_trigger": false
+  },
+  {
+    "query": "Run the UI optimizer on the color and layout of this screen.",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve this product's onboarding, billing and operating costs.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor this single React component without changing behavior.",
+    "should_trigger": false
+  },
+  {
+    "query": "Check the title tag and meta description on this one landing page.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I get our docs cited in ChatGPT and Perplexity answers?",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize and validate the frontmatter of our SEO skill.",
+    "should_trigger": false
+  },
+  {
+    "query": "Check that this standalone llms.txt complies with its format.",
+    "should_trigger": false
+  }
+]

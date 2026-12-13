@@ -1,0 +1,122 @@
+[
+  {
+    "query": "evaluate and validate our assertion test suite coverage",
+    "should_trigger": false
+  },
+  {
+    "query": "run autonomous eval convergence loop on this new skill",
+    "should_trigger": false
+  },
+  {
+    "query": "optimize this system prompt for customer support interactions",
+    "should_trigger": false
+  },
+  {
+    "query": "review and critique this runbook document in place",
+    "should_trigger": false
+  },
+  {
+    "query": "audit our git commit history for security disclosures",
+    "should_trigger": false
+  },
+  {
+    "query": "format these markdown tables using prettier",
+    "should_trigger": false
+  },
+  {
+    "query": "scaffold a new repository structure with CI actions",
+    "should_trigger": false
+  },
+  {
+    "query": "one-shot review of git diff on branch fix-login",
+    "should_trigger": false
+  },
+  {
+    "query": "benchmark LLM token throughput on metal accelerator",
+    "should_trigger": false
+  },
+  {
+    "query": "tune this slow postgresql query execution plan",
+    "should_trigger": true
+  },
+  {
+    "query": "Optimize this PostgreSQL SELECT without changing its results.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run dqo on queries/report.sql.",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does this SQL query do a full table scan?",
+    "should_trigger": true
+  },
+  {
+    "query": "Suggest an index for this exact MySQL join query.",
+    "should_trigger": true
+  },
+  {
+    "query": "Tune the OFFSET pagination in this SQL file.",
+    "should_trigger": true
+  },
+  {
+    "query": "Read this EXPLAIN plan and fix the SQL bottleneck.",
+    "should_trigger": true
+  },
+  {
+    "query": "This correlated subquery is slow; rewrite it with equivalent SQL semantics.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit SQL NULL behavior before replacing NOT IN.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review my SQLite query in read-only mode.",
+    "should_trigger": true
+  },
+  {
+    "query": "Improve this SQL query and compare before/after plans.",
+    "should_trigger": true
+  },
+  {
+    "query": "Optimize this MongoDB aggregation pipeline.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor the ORM code that issues one query per user.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a dimensional warehouse and dbt models.",
+    "should_trigger": false
+  },
+  {
+    "query": "Normalize the database schema without a concrete query.",
+    "should_trigger": false
+  },
+  {
+    "query": "Teach me how SQL indexes work in general.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit a skill evaluation JSON suite.",
+    "should_trigger": false
+  },
+  {
+    "query": "Harden this system prompt that generates SQL.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this prose SQL migration guide for clarity.",
+    "should_trigger": false
+  },
+  {
+    "query": "Find a bug in the database connection pool implementation.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tune Atlas Search relevance for my index.",
+    "should_trigger": false
+  }
+]

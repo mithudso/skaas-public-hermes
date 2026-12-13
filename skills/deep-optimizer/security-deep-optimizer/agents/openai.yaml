@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Security Optimizer"
+  short_description: "Audit and harden codebase and website security"
+  default_prompt: "Use $security-deep-optimizer to review this codebase and website, prioritizing authentication and authorization."

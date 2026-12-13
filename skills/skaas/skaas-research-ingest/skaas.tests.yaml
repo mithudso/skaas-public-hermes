@@ -1,0 +1,8 @@
+- query: "ingest my local llms packs and concept trees into our research repository"
+  expect: { skill: skaas-research-ingest, top_k: 1 }
+- query: "find and archive existing research directories from a workstation"
+  expect: { skill: skaas-research-ingest, top_k: 1 }
+- query: "copy old research evidence files into the private research repository"
+  expect: { skill: skaas-research-ingest, top_k: 1 }
+- query: "choose a table for dinner"
+  expect: { none: true }

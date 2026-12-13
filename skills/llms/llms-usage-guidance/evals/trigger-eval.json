@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Should I open llms-small.txt before grepping the repo?",
+    "should_trigger": true
+  },
+  {
+    "query": "is it worth building a search index over my 200KB docs repo for agent lookups?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I check how big a remote llms.txt is before fetching it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where should project facts live to cut agent cost: CLAUDE.md, llms files or an index?",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm about to Read a 90k token llms-full.txt, any reason not to?",
+    "should_trigger": true
+  },
+  {
+    "query": "what did the measurement say about agents actually opening llms files?",
+    "should_trigger": true
+  },
+  {
+    "query": "Do llms-facts.txt files save tokens vs putting the same facts in AGENTS.md?",
+    "should_trigger": true
+  },
+  {
+    "query": "Trim my CLAUDE.md facts block to fit the recommended token budget",
+    "should_trigger": true
+  },
+  {
+    "query": "for a chat model with no repo, which llms file do I fetch first?",
+    "should_trigger": true
+  },
+  {
+    "query": "What does reading a 20k token file cost across later cached turns?",
+    "should_trigger": true
+  },
+  {
+    "query": "Generate llms-full.txt for my site",
+    "should_trigger": false
+  },
+  {
+    "query": "Run a semantic search over my hub docsets for 'webhook retries'",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert my notes folder into an llms.txt family",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit and fix the structure of my existing llms-small.txt",
+    "should_trigger": false
+  },
+  {
+    "query": "Recall what we decided last sprint about the caching layer",
+    "should_trigger": false
+  },
+  {
+    "query": "Give me a recipe for vegetable curry",
+    "should_trigger": false
+  },
+  {
+    "query": "What's 15% of 240?",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how a bill becomes law in the US",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a limerick about a cat",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I tie a bowline knot?",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,26 @@
+name: skaas
+version: 0.1.0
+description: "SKaaS for Hermes: skill suggestions for each request and, when you turn them on, project context for a session and a record of it."
+author: SKaaS
+license: Apache-2.0
+homepage: https://github.com/mithudso/skaas-public-hermes
+manifest_version: 2
+tags: [skaas, skills, memory, tracking]
+provides_hooks:
+  - pre_llm_call
+  - on_session_end
+  - post_compaction
+  - on_session_finalize
+config_schema:
+  suggest_skills:
+    type: bool
+    default: true
+    description: "Before each turn, ask the skaas tool which skills of your SKaaS catalog match the request and add the suggestions to that turn's user message."
+  work_hooks:
+    type: bool
+    default: false
+    description: "Add the context of a bound project to the first turn of a session, and tell the skaas tool when a turn ends, when a session is compacted and when it ends. This can send prompt and session text to your SKaaS service. Bind the checkout first with skaas work bind."
+  skaas_path:
+    type: str
+    default: ""
+    description: "Full path of the skaas command-line tool, when it is not on the PATH of Hermes. The MCP server entry does not read this setting."

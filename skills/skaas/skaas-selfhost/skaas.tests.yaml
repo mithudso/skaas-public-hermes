@@ -1,0 +1,53 @@
+# Routing tests of skaas-selfhost. The suite runs against all five product skills, so the cases
+# that belong to another skill are checked against it. From the repository root:
+#   skaas test skills --file skills/skaas-selfhost/skaas.tests.yaml
+
+# Cases for this skill.
+- query: "run self-hosted SKaaS with Docker Compose"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "back up and restore the database of my self-hosted SKaaS"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "verify the compose stack and rotate passwords"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "upgrade the self-hosted server and pick a search level"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "my mongot container is unhealthy"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "restore a mongodump on the compose stack"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "run SKaaS on my own server"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+
+# Cases that belong to one of the other four skills.
+- query: "manage organization members and create a token"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "load a skill from SKaaS over MCP"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "fix the findings in my audit report"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+- query: "write a skill description and routing tests"
+  expect: { skill: skaas-author, top_k: 1 }
+
+# Cases that no skill should answer: greetings and requests from other fields.
+- query: "good night"
+  expect: { none: true }
+- query: "recommend a movie for tonight"
+  expect: { none: true }
+- query: "write a SQL query that counts users by country"
+  expect: { none: true }
+
+# Cases for startup trouble and passwords.
+- query: "docker compose up fails and mongodb is unhealthy"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "rotate the database passwords"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+
+# A request about another container must not select it.
+- query: "set up a docker container for postgres"
+  expect: { none: true }
+
+# Cases for the application profile.
+- query: "start the self-hosted SKaaS application with docker compose"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "the self-hosted skaas server exits at start with status 78"
+  expect: { skill: skaas-selfhost, top_k: 1 }

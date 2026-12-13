@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Optimize this PostgreSQL SELECT and read its EXPLAIN plan.",
+    "should_trigger": true
+  },
+  {
+    "query": "Why is MySQL doing a full table scan on this reporting query?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run /deep-query-optimizer on this SQL statement.",
+    "should_trigger": true
+  },
+  {
+    "query": "Tune the JOIN order in our SQL Server report.",
+    "should_trigger": true
+  },
+  {
+    "query": "Find a sargable predicate that preserves these SQL results.",
+    "should_trigger": true
+  },
+  {
+    "query": "Check which index serves this WHERE clause plus ORDER BY.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can this SQL query replace offset pagination with a keyset?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our SQLite plan uses a temporary sort. How should the query change?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the SQL slow-query trace and recommend an index.",
+    "should_trigger": true
+  },
+  {
+    "query": "Optimize this relational update's filter without executing the update.",
+    "should_trigger": true
+  },
+  {
+    "query": "Tune this MongoDB aggregation pipeline.",
+    "should_trigger": false
+  },
+  {
+    "query": "Redesign the PostgreSQL backup and restore policy.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what a foreign key does.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build an application that displays SQL analytics.",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve the natural-language prompt that writes SQL.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review prose in our database migration runbook.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tune the vector search embedding model.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up PostgreSQL read replicas for our hosting region.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review dbt warehouse architecture without an individual SQL query.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix a dead network connection to our database host.",
+    "should_trigger": false
+  }
+]

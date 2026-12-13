@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Map the whole family around observability and tell me what concepts I am missing.",
+    "should_trigger": true
+  },
+  {
+    "query": "cfe on distributed consensus: score the gaps and research the best ones until the map saturates",
+    "should_trigger": true
+  },
+  {
+    "query": "What am I missing about vector databases in general? Explore the field and queue the research.",
+    "should_trigger": true
+  },
+  {
+    "query": "Continue the research queue for the networking family and expand the frontier.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a concept family explorer pass on database internals, dry run first.",
+    "should_trigger": true
+  },
+  {
+    "query": "research everything around container orchestration and keep going until nothing new shows up",
+    "should_trigger": true
+  },
+  {
+    "query": "Research Raft log compaction properly and make a skill.",
+    "should_trigger": false
+  },
+  {
+    "query": "Go as deep as possible on one concept: how Bloom filters are sized.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the default TCP initial window?",
+    "should_trigger": false
+  },
+  {
+    "query": "Run the whole chain for streaming systems: scout, plan, research, llms packs, report.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor my parser module.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize the notes in this folder.",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Choose the right optimizer for each artifact in a mixed project folder.",
+    "should_trigger": true
+  },
+  {
+    "query": "Sweep this folder of queries, prompts and prose using the optimizer family.",
+    "should_trigger": true
+  },
+  {
+    "query": "Pick the optimizer family member for the files touched this session.",
+    "should_trigger": true
+  },
+  {
+    "query": "Resume the folder sweep using its ledger.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the optimizer sweep on our project notes and source files, then list what is still open.",
+    "should_trigger": true
+  },
+  {
+    "query": "I need the router that dispatches review and fix loops by artifact.",
+    "should_trigger": true
+  },
+  {
+    "query": "Classify these inputs into code, SQL, llms, and prose optimizers.",
+    "should_trigger": true
+  },
+  {
+    "query": "Route this mixed list to the convergence optimizers and report skipped files.",
+    "should_trigger": true
+  },
+  {
+    "query": "Scan this session's changed artifacts and dispatch each one to its optimizer.",
+    "should_trigger": true
+  },
+  {
+    "query": "Which convergence-loop family members handle a product audit and a strategy backtest?",
+    "should_trigger": true
+  },
+  {
+    "query": "Ship the already-approved Git tag to the registry.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what a SQL index is.",
+    "should_trigger": false
+  },
+  {
+    "query": "Calculate the SHA-256 of this one file.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this customer message into French.",
+    "should_trigger": false
+  },
+  {
+    "query": "Choose a new brand color palette from scratch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Debug one specific failing unit test only.",
+    "should_trigger": false
+  },
+  {
+    "query": "Install an MCP connector.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a results table from this CSV.",
+    "should_trigger": false
+  },
+  {
+    "query": "Pick a brokerage account for simulated trading.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft an entirely new application from my idea.",
+    "should_trigger": false
+  }
+]

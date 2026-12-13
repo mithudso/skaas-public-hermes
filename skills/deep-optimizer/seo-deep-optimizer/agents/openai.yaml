@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep SEO Optimizer"
+  short_description: "Audit and repair website SEO one check at a time"
+  default_prompt: "Use $seo-deep-optimizer to audit and fix the organic SEO of this site."

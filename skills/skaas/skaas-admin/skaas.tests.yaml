@@ -1,0 +1,53 @@
+# Routing tests of skaas-admin. The suite runs against all five product skills, so the cases
+# that belong to another skill are checked against it. From the repository root:
+#   skaas test skills --file skills/skaas-admin/skaas.tests.yaml
+
+# Cases for this skill.
+- query: "invite a teammate as admin"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "how many MCP calls did we use this month"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "roll production back to last week's snapshot"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "review the updater queue and move a channel to a snapshot"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "check billing and usage and the plan limits"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "set the repository policy that blocks a publish"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "create an API token for the CI job"
+  expect: { skill: skaas-admin, top_k: 1 }
+
+# Cases that belong to one of the other four skills.
+- query: "set up Docker Compose to host SKaaS myself"
+  expect: { skill: skaas-selfhost, top_k: 1 }
+- query: "install a skill and pin it to a release hash"
+  expect: { skill: skaas-use, top_k: 1 }
+- query: "write routing tests for my skill"
+  expect: { skill: skaas-author, top_k: 1 }
+- query: "fix the audit findings of a release"
+  expect: { skill: skaas-audit-fix, top_k: 1 }
+
+# Cases that no skill should answer: greetings and requests from other fields.
+- query: "hi"
+  expect: { none: true }
+- query: "translate this paragraph into French"
+  expect: { none: true }
+- query: "add a new member to my gym"
+  expect: { none: true }
+
+# Cases for withdrawing a release, subscriptions and upstream proposals.
+- query: "yank a bad release"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "an upstream update proposal needs review"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "revoke a leaked API token"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "remove a member who left the company"
+  expect: { skill: skaas-admin, top_k: 1 }
+- query: "cancel our subscription"
+  expect: { skill: skaas-admin, top_k: 2 }
+
+# A generic request that shares words with the description must not select it.
+- query: "back up my photos"
+  expect: { none: true }

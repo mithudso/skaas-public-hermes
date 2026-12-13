@@ -1,0 +1,8 @@
+# Merge this into ~/.hermes/config.yaml when the machine cannot run the skaas tool. Replace <org>.
+# Put SKAAS_TOKEN in ~/.hermes/.env: Hermes resolves ${SKAAS_TOKEN} from there when it reads the file,
+# so the token never sits in config.yaml.
+mcp_servers:
+  skaas:
+    url: https://mcp.skaas.io/v1/<org>
+    headers:
+      Authorization: "Bearer ${SKAAS_TOKEN}"
